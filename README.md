@@ -8,18 +8,18 @@ Reúne **símbolos de esquema, huellas para PCB (footprints) y modelos 3D** de c
 
 | Ruta | Contenido |
 | --- | --- |
-| [MyLibraries/](MyLibraries/) | Bibliotecas organizadas principalmente por referencia de componente o nombre de módulo. También incluye recursos para antenas, conectores, logotipos y fabricación de PCB. |
+| [Components/](Components/) | Bibliotecas organizadas principalmente por referencia de componente o nombre de módulo. También incluye recursos para antenas, conectores, logotipos y fabricación de PCB. |
 | [3dmodels/](3dmodels/) | Colección de modelos 3D de componentes y módulos, principalmente en formato STEP (`.step` y `.stp`), con algunas colecciones agrupadas en carpetas `.3dshapes`. |
 
-Los modelos 3D también pueden encontrarse dentro de la carpeta de cada componente en `MyLibraries/`. Algunas bibliotecas incluyen instrucciones de instalación, tablas de pines, dibujos o documentación adicional.
+Los modelos 3D también pueden encontrarse dentro de la carpeta de cada componente en `Components/`. Algunas bibliotecas incluyen instrucciones de instalación, tablas de pines, dibujos o documentación adicional.
 
 ## Recursos incluidos
 
-- **Módulos propios:** [BlueModule Big](MyLibraries/BlueModule_Big/), [BlueModule Compact](MyLibraries/BlueModule_Compact/), [BlueModule Neo Compact](MyLibraries/BlueModule_Neo_Compact/) y [Glaz GSM](MyLibraries/Glaz_GSM/), entre otros.
-- **Microcontroladores y conectividad:** componentes Nordic nRF52, nRF53, [nRF54L15](MyLibraries/NRF54L15-QFAA-R/), [nRF7002](MyLibraries/NRF7002-QFAA-R/) y [nRF9151](MyLibraries/nRF9151/), además de STM32, interfaces Ethernet como [W5500](MyLibraries/W5500/) y componentes UWB.
+- **Módulos propios:** [BlueModule Big](Components/BlueModule_Big/), [BlueModule Compact](Components/BlueModule_Compact/), [BlueModule Neo Compact](Components/BlueModule_Neo_Compact/) y [Glaz GSM](Components/Glaz_GSM/), entre otros.
+- **Microcontroladores y conectividad:** componentes Nordic nRF52, nRF53, [nRF54L15](Components/NRF54L15-QFAA-R/), [nRF7002](Components/NRF7002-QFAA-R/) y [nRF9151](Components/nRF9151/), además de STM32, interfaces Ethernet como [W5500](Components/W5500/) y componentes UWB.
 - **Alimentación y protección:** reguladores, convertidores DC/DC, cargadores de batería, MOSFET, diodos y protecciones.
 - **Sensores, memorias y periféricos:** sensores ópticos y de movimiento, memorias Flash, pantallas y lectores de códigos.
-- **Conectores y elementos de PCB:** USB, FPC/FFC, RF, SIM, conectores de batería, antenas, fiduciales, taladros de montaje y [huellas de panelización](MyLibraries/Panelization.pretty/).
+- **Conectores y elementos de PCB:** USB, FPC/FFC, RF, SIM, conectores de batería, antenas, fiduciales, taladros de montaje y [huellas de panelización](Components/Panelization.pretty/).
 
 ## Formatos principales
 
@@ -40,12 +40,12 @@ El contenido disponible varía entre componentes: no todas las carpetas incluyen
    git clone https://github.com/SBouABTC/ABTC_Design_Components.git
    ```
 
-2. Busca el componente por su referencia en `MyLibraries/`.
+2. Busca el componente por su referencia en `Components/`.
 3. En **Preferencias → Gestionar bibliotecas de símbolos**, añade su archivo `.kicad_sym`.
 4. En **Preferencias → Gestionar bibliotecas de huellas**, añade la carpeta `.pretty` correspondiente. Puedes registrar las bibliotecas a nivel global o solo para el proyecto.
 5. Comprueba que el campo **Footprint** del símbolo coincide con el nombre de biblioteca y la huella registrados.
 6. Revisa la asociación del modelo 3D y ajusta su ruta a la ubicación de tu copia del repositorio. Algunas bibliotecas utilizan variables de ruta o referencias procedentes de otros proyectos.
 
-Por ejemplo, la biblioteca [GD25WB256EWIGR](MyLibraries/GD25WB256EWIGR/) contiene el símbolo `GD25WB256EWIGR.kicad_sym`, la carpeta de huellas `GD25WB256EWIGR.pretty` y el modelo `GD25WB256EWIGR.step`.
+Por ejemplo, la biblioteca [GD25WB256EWIGR](Components/GD25WB256EWIGR/) contiene el símbolo `GD25WB256EWIGR.kicad_sym`, la carpeta de huellas `GD25WB256EWIGR.pretty` y el modelo `GD25WB256EWIGR.step`.
 
-Para los módulos con instrucciones específicas, como [BlueModule Big](MyLibraries/BlueModule_Big/README_ES.md) y [BlueModule Compact](MyLibraries/BlueModule_Compact/README.txt), sigue su documentación para configurar las rutas y asociaciones.
+Para los módulos con instrucciones específicas, como [BlueModule Big](Components/BlueModule_Big/README_ES.md) y [BlueModule Compact](Components/BlueModule_Compact/README.txt), sigue su documentación para configurar las rutas y asociaciones.

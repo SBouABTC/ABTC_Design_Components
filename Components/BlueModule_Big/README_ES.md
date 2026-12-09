@@ -28,7 +28,7 @@ Generado a partir de `BlueModule_Big.kicad_pcb`.
 3. El símbolo ya referencia `BlueModule_Big:BlueModule_Big_Module`.
 4. El modelo `3D_BM_Big.step` ya está incluido en `BlueModule_Big.3dshapes`.
 5. En **Preferencias → Configurar rutas**, crea la variable `BLUEMODULE_BIG_3D_DIR` con el valor de esa carpeta. Por ejemplo:
-   `D:\Programs\KiCad\MyLibraries\BlueModule_Big\BlueModule_Big.3dshapes`
+   `D:\Programs\KiCad\Components\BlueModule_Big\BlueModule_Big.3dshapes`
 
 ## Keep-out de antena
 
