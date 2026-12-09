@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP CPC1020NTR
+D Solid State Relays - PCB Mount 1-Form-A 30V 1200V Solid State Relay
+K
+F http://www.ixysic.com/home/pdfs.nsf/www/CPC1020N.pdf/$file/CPC1020N.pdf
+$ENDCMP
+#
+#End Doc Library

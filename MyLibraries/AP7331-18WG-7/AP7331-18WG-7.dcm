@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP AP7331-18WG-7
+D Diodes Inc AP7331-18WG-7, Single Linear Voltage Regulator, 300mA 1.8 V, +/-2%, 5-Pin SOT-25
+K
+F https://www.diodes.com//assets/Datasheets/AP7331.pdf
+$ENDCMP
+#
+#End Doc Library

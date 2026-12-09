@@ -1,0 +1,26 @@
+EESchema-LIBRARY Version 2.3
+#encoding utf-8
+#SamacSys ECAD Model BAT54-7-F
+#/236383/1327196/2.50/3/3/Diode
+DEF BAT54-7-F D 0 30 Y Y 1 F N
+F0 "D" 750 300 50 H V L CNN
+F1 "BAT54-7-F" 750 200 50 H V L CNN
+F2 "SOT96P240X110-3N" 750 100 50 H I L CNN
+F3 "https://www.diodes.com/assets/Datasheets/ds11005.pdf" 750 0 50 H I L CNN
+F4 "Diodes Inc 30V 200mA, Diode, 3-Pin SOT-23 BAT54-7-F" 750 -100 50 H I L CNN "Description"
+F5 "1.1" 750 -200 50 H I L CNN "Height"
+F6 "Diodes Incorporated" 750 -300 50 H I L CNN "Manufacturer_Name"
+F7 "BAT54-7-F" 750 -400 50 H I L CNN "Manufacturer_Part_Number"
+F8 "621-BAT54-F" 750 -500 50 H I L CNN "Mouser Part Number"
+F9 "https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/BAT54-7-F?qs=MTaYh%2FqtpVeQXpTE0N4TXQ%3D%3D" 750 -600 50 H I L CNN "Mouser Price/Stock"
+F10 "BAT54-7-F" 750 -700 50 H I L CNN "Arrow Part Number"
+F11 "https://www.arrow.com/en/products/bat54-7-f/diodes-incorporated?region=europe" 750 -800 50 H I L CNN "Arrow Price/Stock"
+DRAW
+X A 1 0 0 200 R 50 50 0 0 P
+X NC 2 0 -100 200 R 50 50 0 0 N
+X K 3 900 0 200 L 50 50 0 0 P
+P 5 0 1 6 200 100 700 100 700 -200 200 -200 200 100 N
+ENDDRAW
+ENDDEF
+#
+#End Library

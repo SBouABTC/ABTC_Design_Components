@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP TPS6285020MQDRLRQ1
+D Switching Voltage Regulators 2.7-V to 6-V, 2-A automotive step-down converter in SOT583 package
+K
+F https://www.ti.com/lit/ds/symlink/tps628502-q1.pdf?ts=1630315566630&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FTPS628502-Q1
+$ENDCMP
+#
+#End Doc Library

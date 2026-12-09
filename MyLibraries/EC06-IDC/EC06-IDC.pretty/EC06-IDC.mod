@@ -1,0 +1,91 @@
+PCBNEW-LibModule-V1  2024-03-05 10:27:56
+# encoding utf-8
+Units mm
+$INDEX
+EC06IDC
+$EndINDEX
+$MODULE EC06IDC
+Po 0 0 0 15 65e6f3ac 00000000 ~~
+Li EC06IDC
+Cd EC06IDC
+Kw Connector
+Sc 0
+At STD
+AR 
+Op 0 0 0
+T0 -0.000 -7 1.27 1.27 0 0.254 N V 21 N "J**"
+T1 -0.000 -7 1.27 1.27 0 0.254 N I 21 N "EC06IDC"
+DS -6.5 -16 6.5 -16 0.2 24
+DS 6.5 -16 6.5 2 0.2 24
+DS 6.5 2 -6.5 2 0.2 24
+DS -6.5 2 -6.5 -16 0.2 24
+DS -13 -1 13 -1 0.2 24
+DS -6.5 -1 -6.5 2 0.1 21
+DS -6.5 2 6.5 2 0.1 21
+DS 6.5 2 6.5 -1 0.1 21
+DS 6.5 -1 6.5 -1 0.1 21
+$PAD
+Po 3.810 -1
+Sh "1" R 1.020 1.280 0 0 0
+Dr 0.75 0 0
+At STD N 00E0FFFF
+Ne 0 ""
+$EndPAD
+$PAD
+Po 2.540 -1
+Sh "2" R 1.020 1.280 0 0 0
+Dr 0.75 0 0
+At STD N 00E0FFFF
+Ne 0 ""
+$EndPAD
+$PAD
+Po 1.270 -1
+Sh "3" R 1.020 1.280 0 0 0
+Dr 0.75 0 0
+At STD N 00E0FFFF
+Ne 0 ""
+$EndPAD
+$PAD
+Po -1.270 -1
+Sh "4" R 1.020 1.280 0 0 0
+Dr 0.75 0 0
+At STD N 00E0FFFF
+Ne 0 ""
+$EndPAD
+$PAD
+Po -2.540 -1
+Sh "5" R 1.020 1.280 0 0 0
+Dr 0.75 0 0
+At STD N 00E0FFFF
+Ne 0 ""
+$EndPAD
+$PAD
+Po -3.810 -1
+Sh "6" R 1.020 1.280 0 0 0
+Dr 0.75 0 0
+At STD N 00E0FFFF
+Ne 0 ""
+$EndPAD
+$PAD
+Po 4.810 -1
+Sh "7" C 0.320 0.320 0 0 900
+Dr 0.64 0 0
+At STD N 00E0FFFF
+Ne 0 ""
+$EndPAD
+$PAD
+Po -5.540 -1
+Sh "8" C 0.320 0.320 0 0 900
+Dr 0.64 0 0
+At STD N 00E0FFFF
+Ne 0 ""
+$EndPAD
+$PAD
+Po 0.000 -0
+Sh "9" C 0.535 0.535 0 0 900
+Dr 1.07 0 0
+At STD N 00E0FFFF
+Ne 0 ""
+$EndPAD
+$EndMODULE EC06IDC
+$EndLIBRARY

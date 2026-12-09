@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP AP3012KTR-G1
+D Boost Switching Regulator IC Positive Adjustable 1.25V 1 Output 500mA (Switch) SC-74A, SOT-753
+K
+F https://www.diodes.com/assets/Datasheets/AP3012.pdf
+$ENDCMP
+#
+#End Doc Library

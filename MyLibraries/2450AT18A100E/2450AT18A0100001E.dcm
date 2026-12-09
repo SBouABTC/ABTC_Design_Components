@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP 2450AT18A0100001E
+D Antennas, 1206, 2400-2500MHz, 2W, 0.5dBi (typ), Mini 2.45GHz Antenna, Ni/Sn (RoHS), 7" Reel Embossed Tape
+K
+F https://www.johansontechnology.com/datasheets/2450AT18A100/2450AT18A100.pdf
+$ENDCMP
+#
+#End Doc Library

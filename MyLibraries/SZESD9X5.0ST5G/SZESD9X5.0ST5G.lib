@@ -1,0 +1,29 @@
+EESchema-LIBRARY Version 2.3
+#encoding utf-8
+#SamacSys ECAD Model SZESD9X5.0ST5G
+#/2376585/1327196/2.50/2/2/Diode ESD (Uni-directional)
+DEF SZESD9X5.0ST5G D 0 30 Y Y 1 F N
+F0 "D" 400 350 50 H V L CNN
+F1 "SZESD9X5.0ST5G" 400 250 50 H V L CNN
+F2 "SODFL1006X40N" 400 150 50 H I L CNN
+F3 "https://www.onsemi.com/pub/Collateral/ESD9X3.3ST5G-D.PDF" 400 50 50 H I L CNN
+F4 "SZ Prefix for Automotive and Other Applications Requiring Unique Site and Control Change Requirements; Small Body Outline Dimensions: 0.039 x 0.024 (1.0 mm x 0.60 mm); Low Body Height: 0.017 (0.43 mm) Max; Standoff Voltage: 3.3 V 12 V; Low Leakage; Response Time is Typically < 1 ns; ESD Rating of Class 3 (> 16 kV) per Human Body Model; IEC6100042 Level 4 ESD Protection; These are PbFree Devices" 400 -50 50 H I L CNN "Description"
+F5 "0.4" 400 -150 50 H I L CNN "Height"
+F6 "onsemi" 400 -250 50 H I L CNN "Manufacturer_Name"
+F7 "SZESD9X5.0ST5G" 400 -350 50 H I L CNN "Manufacturer_Part_Number"
+F8 "863-SZESD9X5.0ST5G" 400 -450 50 H I L CNN "Mouser Part Number"
+F9 "https://www.mouser.co.uk/ProductDetail/onsemi/SZESD9X5.0ST5G?qs=slMPpRTKD5rhob477d998g%3D%3D" 400 -550 50 H I L CNN "Mouser Price/Stock"
+F10 "SZESD9X5.0ST5G" 400 -650 50 H I L CNN "Arrow Part Number"
+F11 "https://www.arrow.com/en/products/szesd9x5.0st5g/on-semiconductor?region=nac" 400 -750 50 H I L CNN "Arrow Price/Stock"
+DRAW
+X ~ 1 0 0 100 R 50 50 0 0 P
+X ~ 2 600 0 100 L 50 50 0 0 P
+P 4 0 1 6 200 0 400 100 400 -100 200 0 N
+P 2 0 1 6 200 100 200 -100 N
+P 2 0 1 6 100 0 200 0 N
+P 2 0 1 6 500 0 400 0 N
+P 2 0 1 6 200 -100 260 -100 N
+ENDDRAW
+ENDDEF
+#
+#End Library

@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP WIZ850IO
+D WIZ820io network module that uses SPI and includes a W5500 and RJ45 jack with integrated transformer
+K
+F http://wizwiki.net/wiki/doku.php?id=products:wiz850io:start#hardware_specification
+$ENDCMP
+#
+#End Doc Library

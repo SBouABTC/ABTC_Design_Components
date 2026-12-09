@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP LCC110PTR
+D Solid State Relays - PCB Mount 1-Form-C 350V 120 mA Solid State Relay
+K
+F http://www.ixysic.com/home/pdfs.nsf/www/LCC110.pdf/$file/LCC110.pdf
+$ENDCMP
+#
+#End Doc Library

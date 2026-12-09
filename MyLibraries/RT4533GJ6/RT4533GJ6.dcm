@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP RT4533GJ6
+D RICHTEK - RT4533GJ6 - LED Driver, 1 Output, Boost (Step Up), 2.5 V to 5.5 V in, 1.1 MHz switch, 36.5 V / 1.2 A, TSOT-6
+K
+F https://ad.componentsearchengine.com/Datasheets/2/RT4533GJ6.pdf
+$ENDCMP
+#
+#End Doc Library

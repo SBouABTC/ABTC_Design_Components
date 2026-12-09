@@ -1,0 +1,28 @@
+EESchema-LIBRARY Version 2.3
+#encoding utf-8
+#SamacSys ECAD Model PDTC143ZQC-QZ
+#/16155526/1327196/2.50/5/2/Transistor RET NPN
+DEF PDTC143ZQC-QZ Q 0 30 Y Y 1 F N
+F0 "Q" 2550 300 50 H V L CNN
+F1 "PDTC143ZQC-QZ" 2550 200 50 H V L CNN
+F2 "PDTC123JQCQZ" 2550 100 50 H I L CNN
+F3 "https://assets.nexperia.com/documents/data-sheet/PDTC143X_TO_124XQC-Q_SER.pdf" 2550 0 50 H I L CNN
+F4 "Digital Transistors 50 V, 100 mA NPN resistor-equipped transistor; R1 = 4.7 kohm, R2 = 47  kohm" 2550 -100 50 H I L CNN "Description"
+F5 "0.5" 2550 -200 50 H I L CNN "Height"
+F6 "Nexperia" 2550 -300 50 H I L CNN "Manufacturer_Name"
+F7 "PDTC143ZQC-QZ" 2550 -400 50 H I L CNN "Manufacturer_Part_Number"
+F8 "771-PDTC143ZQC-QZ" 2550 -500 50 H I L CNN "Mouser Part Number"
+F9 "https://www.mouser.co.uk/ProductDetail/Nexperia/PDTC143ZQC-QZ?qs=A6eO%252BMLsxmQZyJFgKMJc0w%3D%3D" 2550 -600 50 H I L CNN "Mouser Price/Stock"
+F10 "PDTC143ZQC-QZ" 2550 -700 50 H I L CNN "Arrow Part Number"
+F11 "https://www.arrow.com/en/products/pdtc143zqc-qz/nexperia?region=nac" 2550 -800 50 H I L CNN "Arrow Price/Stock"
+DRAW
+X INPUT_(BASE) 1 0 0 200 R 50 50 0 0 P
+X GND_(EMITTER) 2 0 -100 200 R 50 50 0 0 P
+X OUTPUT_(COLLECTOR)_1 3 0 -200 200 R 50 50 0 0 P
+X OUTPUT_(COLLECTOR)_2 4 2700 0 200 L 50 50 0 0 P
+X OUTPUT_(COLLECTOR)_3 5 2700 -100 200 L 50 50 0 0 P
+P 5 0 1 6 200 100 2500 100 2500 -300 200 -300 200 100 N
+ENDDRAW
+ENDDEF
+#
+#End Library

@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP MX25R6435FM2IH0
+D IC FLASH 64M SPI 80MHZ 8SOP
+K
+F https://datasheet.datasheetarchive.com/originals/distributors/DKDS-14/274584.pdf
+$ENDCMP
+#
+#End Doc Library

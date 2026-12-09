@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP XP2P038N
+D P-Channel 20 V 5A (Ta) 1.38W (Ta) Surface Mount SOT-23
+K
+F http://download.xsemi-corporation.com/datasheet/XP2P038N.pdf
+$ENDCMP
+#
+#End Doc Library

@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP PE42562A-X
+D RF Switch ICs SP6T, Absorptive, 50? Instrumentation Switch
+K
+F https://www.mouser.cn/datasheet/2/281/pe42562ds-1517880.pdf
+$ENDCMP
+#
+#End Doc Library

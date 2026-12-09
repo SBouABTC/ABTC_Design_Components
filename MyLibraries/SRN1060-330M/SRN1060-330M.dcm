@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP SRN1060-330M
+D Bourns SRN1060 Series Shielded Wire-wound SMD Inductor with a Ferrite Core, 33 uH +/-20% Wire-Wound 3.15A rms Idc
+K
+F https://www.bourns.com/docs/Product-Datasheets/SRN1060.pdf
+$ENDCMP
+#
+#End Doc Library

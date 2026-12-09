@@ -1,0 +1,50 @@
+(footprint "Masach_MS233-20F_RF_Shield_Frame" 
+  (version 20240108)
+  (generator "ChatGPT")
+  (descr "Masach MS233-20F 2-piece EMI/RFI shield frame. Recommended solder footprint: 23.0 x 14.2 mm, 1.5 mm land width, R1.85. Body: 23.3 x 14.5 x 3.0 mm.")
+  (tags "Masach MS233-20F EMI RFI shield frame CRS tin plated steel")
+  (attr smd)
+
+  (fp_text reference "REF**" (at 0 -9.4 0) (layer "F.SilkS")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (fp_text value "MS233-20F" (at 0 9.4 0) (layer "F.Fab")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (fp_text user "${REFERENCE}" (at 0 0 0) (layer "F.Fab")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+
+  ; Courtyard, 0.25 mm clearance around nominal body 23.3 x 14.5 mm
+  (fp_line (start -11.9 -7.5) (end 11.9 -7.5) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+  (fp_line (start 11.9 -7.5) (end 11.9 7.5) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+  (fp_line (start 11.9 7.5) (end -11.9 7.5) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+  (fp_line (start -11.9 7.5) (end -11.9 -7.5) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+
+  ; F.Fab nominal external body outline 23.3 x 14.5 mm, rounded corners approx. R1.85
+  (fp_line (start -9.8 7.25) (end 9.8 7.25) (stroke (width 0.1) (type solid)) (layer "F.Fab"))
+  (fp_arc (start 9.8 7.25) (mid 11.108 6.708) (end 11.65 5.4) (stroke (width 0.1) (type solid)) (layer "F.Fab"))
+  (fp_line (start 11.65 5.4) (end 11.65 -5.4) (stroke (width 0.1) (type solid)) (layer "F.Fab"))
+  (fp_arc (start 11.65 -5.4) (mid 11.108 -6.708) (end 9.8 -7.25) (stroke (width 0.1) (type solid)) (layer "F.Fab"))
+  (fp_line (start 9.8 -7.25) (end -9.8 -7.25) (stroke (width 0.1) (type solid)) (layer "F.Fab"))
+  (fp_arc (start -9.8 -7.25) (mid -11.108 -6.708) (end -11.65 -5.4) (stroke (width 0.1) (type solid)) (layer "F.Fab"))
+  (fp_line (start -11.65 -5.4) (end -11.65 5.4) (stroke (width 0.1) (type solid)) (layer "F.Fab"))
+  (fp_arc (start -11.65 5.4) (mid -11.108 6.708) (end -9.8 7.25) (stroke (width 0.1) (type solid)) (layer "F.Fab"))
+
+  ; Recommended solder land as one continuous SMD custom pad.
+  ; Pad outer envelope: 23.0 x 14.2 mm. Land width: 1.5 mm. Outer corner radius: R1.85.
+  ; Assign pad 1 to GND / chassis shield net.
+  (pad "1" smd custom (at 0 6.35) (size 0.1 0.1) (layers "F.Cu" "F.Paste" "F.Mask")
+    (options (clearance outline) (anchor rect))
+    (primitives
+      (gr_line (start -9.65 0) (end 9.65 0) (width 1.5))
+      (gr_arc (start 9.65 0) (mid 10.428 -0.322) (end 10.75 -1.1) (width 1.5))
+      (gr_line (start 10.75 -1.1) (end 10.75 -11.6) (width 1.5))
+      (gr_arc (start 10.75 -11.6) (mid 10.428 -12.378) (end 9.65 -12.7) (width 1.5))
+      (gr_line (start 9.65 -12.7) (end -9.65 -12.7) (width 1.5))
+      (gr_arc (start -9.65 -12.7) (mid -10.428 -12.378) (end -10.75 -11.6) (width 1.5))
+      (gr_line (start -10.75 -11.6) (end -10.75 -1.1) (width 1.5))
+      (gr_arc (start -10.75 -1.1) (mid -10.428 -0.322) (end -9.65 0) (width 1.5))
+    )
+  )
+)

@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP LPC55S69JBD100
+D High Efficiency Arm Cortex-M33-Based Microcontroller
+K
+F https://www.nxp.com/docs/en/data-sheet/LPC55S6x.pdf
+$ENDCMP
+#
+#End Doc Library

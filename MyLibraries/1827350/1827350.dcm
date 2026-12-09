@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP 1827350
+D PCB header, nominal cross section: 1.5 mm?, color: green, nominal current: 8 A, rated voltage (III/2): 160 V, contact surface: Tin, type of contact: Male connector, Number of potentials: 10, Number of rows: 1, Number of positions per row: 10, number of connections: 10, product range: SMC 1,5/..-G, pitch: 3.81 mm, mounting: Wave soldering, pin layout: Linear pinning, solder pin [P]: 3.4 mm, Stecksystem: MINI COMBICON, Locking: without, type of packaging: packed in cardboard
+K
+F https://www.phoenixcontact.com/online/portal/us/pxc/product_detail_page/!ut/p/z1/5VdNb-IwEP0r7IFbjZ3E-eAYQlVKKRs2YUtyiRzHIHfz1cRA219fp7DbpWpBq4rDKpEVbGfmjd8bD9LAEC5gmJMNXxHBi5ykch2ERuQP_MtLVzWU7zN9gK6HunM5wT-U0VSFP2EIw5qljAqWOESwVVE9wcCeTJoPgsQwUJtZSekvGL
+$ENDCMP
+#
+#End Doc Library

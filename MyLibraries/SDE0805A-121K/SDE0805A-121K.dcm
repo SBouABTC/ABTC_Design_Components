@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP SDE0805A-121K
+D Fixed Inductors 120uH 10% SMD 0805 AEC-Q200
+K
+F https://www.arrow.com/en/products/sde0805a-121k/bourns
+$ENDCMP
+#
+#End Doc Library

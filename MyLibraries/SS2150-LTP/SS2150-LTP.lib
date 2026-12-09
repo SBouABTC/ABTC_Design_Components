@@ -1,0 +1,30 @@
+EESchema-LIBRARY Version 2.3
+#encoding utf-8
+#SamacSys ECAD Model SS2150-LTP
+#/564635/1327196/2.50/2/2/Schottky Diode
+DEF SS2150-LTP D 0 30 Y Y 1 F N
+F0 "D" 500 350 50 H V L CNN
+F1 "SS2150-LTP" 500 250 50 H V L CNN
+F2 "DIOM5226X244N" 500 150 50 H I L CNN
+F3 "https://www.mccsemi.com/pdf/Products/SS22-L~SS220-L(SMA).pdf" 500 50 50 H I L CNN
+F4 "Schottky Barrier Rectifiers" 500 -50 50 H I L CNN "Description"
+F5 "2.44" 500 -150 50 H I L CNN "Height"
+F6 "MCC" 500 -250 50 H I L CNN "Manufacturer_Name"
+F7 "SS2150-LTP" 500 -350 50 H I L CNN "Manufacturer_Part_Number"
+F8 "833-SS2150-LTP" 500 -450 50 H I L CNN "Mouser Part Number"
+F9 "https://www.mouser.co.uk/ProductDetail/Micro-Commercial-Components-MCC/SS2150-LTP?qs=O1HRStiETCiUvjkDmdN3kw%3D%3D" 500 -550 50 H I L CNN "Mouser Price/Stock"
+F10 "SS2150-LTP" 500 -650 50 H I L CNN "Arrow Part Number"
+F11 "https://www.arrow.com/en/products/ss2150-ltp/micro-commercial-components?region=asia" 500 -750 50 H I L CNN "Arrow Price/Stock"
+DRAW
+X ~ 1 100 0 100 R 50 50 0 0 P
+X ~ 2 700 0 100 L 50 50 0 0 P
+P 2 0 1 6 300 100 300 -100 N
+P 3 0 1 6 300 100 340 100 340 60 N
+P 3 0 1 6 300 -100 260 -100 260 -60 N
+P 2 0 1 6 200 0 300 0 N
+P 2 0 1 6 500 0 600 0 N
+P 4 0 1 10 300 0 500 100 500 -100 300 0 F
+ENDDRAW
+ENDDEF
+#
+#End Library

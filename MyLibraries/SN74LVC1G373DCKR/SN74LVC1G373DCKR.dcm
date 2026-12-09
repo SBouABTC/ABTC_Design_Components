@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP SN74LVC1G373DCKR
+D Texas Instruments SN74LVC1G373DCKR, D Type Latch, Transparent, 3 State, 1.65  5.5 V, 6-Pin SC-70
+K
+F http://www.ti.com/lit/gpn/sn74lvc1g373
+$ENDCMP
+#
+#End Doc Library

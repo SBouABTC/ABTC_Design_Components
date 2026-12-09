@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP FT801Q-R
+D FT801Q-R, LCD Controller LCD Support I2C Bus, SPI Buss 3.3 V, 48-Pin VQFN
+K
+F https://brtchip.com/wp-content/uploads/Support/Documentation/Datasheets/ICs/EVE/DS_FT801.pdf
+$ENDCMP
+#
+#End Doc Library

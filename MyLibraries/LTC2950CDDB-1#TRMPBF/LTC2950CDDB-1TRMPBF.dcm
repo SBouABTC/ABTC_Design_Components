@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP LTC2950CDDB-1TRMPBF
+D Pushbutton On/Off Controller
+K
+F https://www.analog.com/media/en/technical-documentation/data-sheets/295012fd.pdf
+$ENDCMP
+#
+#End Doc Library

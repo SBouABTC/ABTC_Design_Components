@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP P6B-04P
+D SP PCB base for Omron G6B-5A relay,5pcs
+K
+F https://omronfs.omron.com/en_US/ecb/products/pdf/en-g6b.pdf
+$ENDCMP
+#
+#End Doc Library

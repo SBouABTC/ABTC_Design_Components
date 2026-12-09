@@ -1,0 +1,416 @@
+
+(kicad_symbol_lib (version 20211014) (generator kicad_symbol_editor)
+  (symbol "SFH_7050" (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+    (property "Reference" "U" (id 0) (at -10.16 23.368 0)
+      (effects (font (size 1.27 1.27)) (justify bottom left))
+    )
+    (property "Value" "SFH_7050" (id 1) (at -10.16 -27.94 0)
+      (effects (font (size 1.27 1.27)) (justify bottom left))
+    )
+    (property "Footprint" "SFH_7050:XDCR_SFH_7050" (id 2) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "MF" "OSRAM Opto" (id 4) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "Description" "\n                        \n                            Oximeter/Heart Rate Sensor Voltage Output\n                        \n" (id 5) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "Package" "None" (id 6) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "Price" "None" (id 7) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "Check_prices" "https://www.snapeda.com/parts/SFH%207050/OSRAM+Opto+Semiconductors+Inc./view-part/?ref=eda" (id 8) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "STANDARD" "Manufacturer Recommendations" (id 9) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "PARTREV" "1.1" (id 10) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "SnapEDA_Link" "https://www.snapeda.com/parts/SFH%207050/OSRAM+Opto+Semiconductors+Inc./view-part/?ref=snap" (id 11) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "MP" "SFH 7050" (id 12) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "Availability" "In Stock" (id 13) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "MANUFACTURER" "OSRAM" (id 14) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (symbol "SFH_7050_0_0"
+      (text "IR" (at -6.604 -20.828 0)
+        (effects (font (size 1.016 1.016)) (justify bottom left))
+      )
+      (text "GREEN" (at -6.604 9.652 0)
+        (effects (font (size 1.016 1.016)) (justify bottom left))
+      )
+      (text "RED" (at -6.604 -5.588 0)
+        (effects (font (size 1.016 1.016)) (justify bottom left))
+      )
+      (polyline
+        (pts (xy -6.096 15.24) (xy -7.62 15.24)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -7.62 15.24) (xy -9.144 15.24)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -9.144 15.24) (xy -7.62 12.7)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -7.62 12.7) (xy -6.096 15.24)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -6.096 12.7) (xy -7.62 12.7)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -7.62 12.7) (xy -9.144 12.7)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -7.62 15.24) (xy -7.62 20.32)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy -7.62 12.7) (xy -7.62 7.62)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy -6.096 0.0) (xy -7.62 0.0)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -7.62 0.0) (xy -9.144 0.0)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -9.144 0.0) (xy -7.62 -2.54)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -7.62 -2.54) (xy -6.096 0.0)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -6.096 -2.54) (xy -7.62 -2.54)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -7.62 -2.54) (xy -9.144 -2.54)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -7.62 0.0) (xy -7.62 5.08)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy -7.62 -2.54) (xy -7.62 -7.62)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy -6.096 -15.24) (xy -7.62 -15.24)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -7.62 -15.24) (xy -9.144 -15.24)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -9.144 -15.24) (xy -7.62 -17.78)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -7.62 -17.78) (xy -6.096 -15.24)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -6.096 -17.78) (xy -7.62 -17.78)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -7.62 -17.78) (xy -9.144 -17.78)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -7.62 -15.24) (xy -7.62 -10.16)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy -7.62 -17.78) (xy -7.62 -22.86)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy 6.096 -2.54) (xy 7.62 -2.54)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 7.62 -2.54) (xy 9.144 -2.54)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 9.144 -2.54) (xy 7.62 0.0)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 7.62 0.0) (xy 6.096 -2.54)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 6.096 0.0) (xy 7.62 0.0)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 7.62 0.0) (xy 9.144 0.0)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 5.334 -1.27) (xy 3.302 -3.048)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 4.3688 -1.6002) (xy 4.8514 -2.159)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 4.8514 -2.159) (xy 5.334 -1.27)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 5.334 -1.27) (xy 4.3688 -1.6002)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 4.3688 -1.6002) (xy 5.1054 -1.5748)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 5.1054 -1.5748) (xy 5.1054 -1.7018)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 4.7752 -1.9812) (xy 4.9276 -1.7526)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 5.4356 -2.5146) (xy 3.4036 -4.2926)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 4.4704 -2.8448) (xy 4.953 -3.4036)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 4.953 -3.4036) (xy 5.4356 -2.5146)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 5.4356 -2.5146) (xy 4.4704 -2.8448)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 4.4704 -2.8448) (xy 5.207 -2.8194)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 5.207 -2.8194) (xy 5.207 -2.9464)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 4.8768 -3.2258) (xy 5.0292 -2.9972)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 7.62 -2.54) (xy 7.62 -7.62)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy 7.62 0.0) (xy 7.62 5.08)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy -7.62 20.32) (xy -10.16 20.32)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy -7.62 7.62) (xy -10.16 7.62)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy -7.62 5.08) (xy -10.16 5.08)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy -7.62 -7.62) (xy -10.16 -7.62)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy -7.62 -10.16) (xy -10.16 -10.16)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy -7.62 -22.86) (xy -10.16 -22.86)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy 10.16 5.08) (xy 7.62 5.08)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy 10.16 -7.62) (xy 7.62 -7.62)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy -3.556 -15.494) (xy -5.588 -17.272)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -4.5212 -15.8242) (xy -4.0386 -16.383)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -4.0386 -16.383) (xy -3.556 -15.494)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -3.556 -15.494) (xy -4.5212 -15.8242)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -4.5212 -15.8242) (xy -3.7846 -15.7988)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -3.7846 -15.7988) (xy -3.7846 -15.9258)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -4.1148 -16.2052) (xy -3.9624 -15.9766)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -3.4544 -16.7386) (xy -5.4864 -18.5166)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -4.4196 -17.0688) (xy -3.937 -17.6276)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -3.937 -17.6276) (xy -3.4544 -16.7386)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -3.4544 -16.7386) (xy -4.4196 -17.0688)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -4.4196 -17.0688) (xy -3.683 -17.0434)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -3.683 -17.0434) (xy -3.683 -17.1704)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -4.0132 -17.4498) (xy -3.8608 -17.2212)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -3.302 -0.508) (xy -5.334 -2.286)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -4.2672 -0.8382) (xy -3.7846 -1.397)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -3.7846 -1.397) (xy -3.302 -0.508)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -3.302 -0.508) (xy -4.2672 -0.8382)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -4.2672 -0.8382) (xy -3.5306 -0.8128)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -3.5306 -0.8128) (xy -3.5306 -0.9398)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -3.8608 -1.2192) (xy -3.7084 -0.9906)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -3.2004 -1.7526) (xy -5.2324 -3.5306)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -4.1656 -2.0828) (xy -3.683 -2.6416)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -3.683 -2.6416) (xy -3.2004 -1.7526)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -3.2004 -1.7526) (xy -4.1656 -2.0828)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -4.1656 -2.0828) (xy -3.429 -2.0574)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -3.429 -2.0574) (xy -3.429 -2.1844)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -3.7592 -2.4638) (xy -3.6068 -2.2352)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -3.302 14.732) (xy -5.334 12.954)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -4.2672 14.4018) (xy -3.7846 13.843)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -3.7846 13.843) (xy -3.302 14.732)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -3.302 14.732) (xy -4.2672 14.4018)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -4.2672 14.4018) (xy -3.5306 14.4272)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -3.5306 14.4272) (xy -3.5306 14.3002)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -3.8608 14.0208) (xy -3.7084 14.2494)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -3.2004 13.4874) (xy -5.2324 11.7094)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -4.1656 13.1572) (xy -3.683 12.5984)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -3.683 12.5984) (xy -3.2004 13.4874)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -3.2004 13.4874) (xy -4.1656 13.1572)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -4.1656 13.1572) (xy -3.429 13.1826)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -3.429 13.1826) (xy -3.429 13.0556)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -3.7592 12.7762) (xy -3.6068 13.0048)) (stroke (width 0.254))
+      )
+      (text "PHOTODIODE" (at -0.254 2.286 0)
+        (effects (font (size 0.8128 0.8128)) (justify bottom left))
+      )
+      (rectangle (start -10.16 -25.4) (end 10.16 22.86)
+        (stroke (width 0.254)) (fill (type background))
+      )
+      (pin passive line (at -15.24 20.32 0) (length 5.08)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "2"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 7.62 0) (length 5.08)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "1"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 5.08 0) (length 5.08)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "3"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 -7.62 0) (length 5.08)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "6"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 -10.16 0) (length 5.08)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "7"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 -22.86 0) (length 5.08)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "8"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 15.24 5.08 180.0) (length 5.08)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "5"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 15.24 -7.62 180.0) (length 5.08)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "4"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+    )
+  )
+)

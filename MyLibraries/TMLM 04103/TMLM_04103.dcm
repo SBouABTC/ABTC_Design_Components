@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP TMLM_04103
+D 4 Watt AC/DC modules, industrial, 85-264 VAC input, encapsulated, PCB mount
+K
+F https://tracopower.com/tmlm04-datasheet/
+$ENDCMP
+#
+#End Doc Library

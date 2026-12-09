@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP UJ32-C-H-G-H2-SMT-TR
+D Type C, USB 3.2 Gen 2x2, 20 Gbps, 20 Vac, 5 A, Right Angle, Gold Flash, Surface Mount, Black Insulator, USB Receptacle
+K
+F https://www.sameskydevices.com/product/resource/uj32-c-h-g-h2-smt-tr.pdf
+$ENDCMP
+#
+#End Doc Library

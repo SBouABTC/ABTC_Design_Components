@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP SARA-R422S-00B
+D Cellular 4G LTE CAT M1/NB-IoT Transceiver Module 700MHz, 750MHz, 800MHz, 850MHz, 900MHz, 1.7GHz, 1.8GHz, 1.9GHz, 2.1GHz Antenna Not Included, Castellation Surface Mount
+K
+F https://content.u-blox.com/sites/default/files/SARA-R4_DataSheet_UBX-16024152.pdf
+$ENDCMP
+#
+#End Doc Library

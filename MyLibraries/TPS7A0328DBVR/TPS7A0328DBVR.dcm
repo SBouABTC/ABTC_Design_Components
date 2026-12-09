@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP TPS7A0328DBVR
+D TPS7A03 Nano power IQ 200 nA 200 mA Low Dropout Voltage Regulator With Fast Transient Response
+K
+F https://www.ti.com/lit/ds/symlink/tps7a03.pdf?ts=1623310268825
+$ENDCMP
+#
+#End Doc Library

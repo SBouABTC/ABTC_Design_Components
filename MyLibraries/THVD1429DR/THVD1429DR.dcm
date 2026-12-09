@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP THVD1429DR
+D 3.3-V to 5-V RS-485 transceiver with surge protection
+K
+F http://www.ti.com/lit/ds/symlink/thvd1429.pdf
+$ENDCMP
+#
+#End Doc Library

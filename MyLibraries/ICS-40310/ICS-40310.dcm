@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP ICS-40310
+D MEMS Microphones Ultra-Low Current, Low-Noise Microphone with Analog Output
+K
+F https://product.tdk.com/system/files/dam/doc/product/sw_piezo/mic/mems-mic/data_sheet/ics-40310-datasheet-v1.2.pdf
+$ENDCMP
+#
+#End Doc Library

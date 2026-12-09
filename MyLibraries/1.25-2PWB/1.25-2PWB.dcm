@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP 1.25-2PWB
+D 1x2P 1 1.25mm Male pin 2 -40~+85 Surface Mount SMD,P=1.25mm Wire To Board / Wire To Wire Connector ROHS
+K
+F https://datasheet.lcsc.com/lcsc/2110250930_DEALON-1-25-2PWB_C2905009.pdf
+$ENDCMP
+#
+#End Doc Library

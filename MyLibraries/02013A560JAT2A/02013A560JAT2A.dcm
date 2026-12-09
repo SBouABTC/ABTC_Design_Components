@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP 02013A560JAT2A
+D Capacitor MLCC 0201 56pF 25V AVX 0201 Standard 56pF Ceramic Multilayer Capacitor, 25 V dc, +125C, C0G Dielectric, +/-5% SMD
+K
+F http://www.mouser.com/catalog/supplier/library/pdf/AVXSurfaceMountCeramic.pdf
+$ENDCMP
+#
+#End Doc Library

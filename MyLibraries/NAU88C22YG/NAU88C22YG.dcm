@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP NAU88C22YG
+D 24-bit Stereo Audio Codec with Speaker Driver
+K
+F https://datasheetspdf.com/pdf-file/1134755/nuvoton/NAU88C22/1
+$ENDCMP
+#
+#End Doc Library

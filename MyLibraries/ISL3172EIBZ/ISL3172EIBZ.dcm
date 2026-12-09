@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP ISL3172EIBZ
+D The Renesas ISL317xE are +/-15kV IEC61000 ESD protected, 3. 3V powered single transceivers that meet both the RS-485 and RS-422 standards for balanced communication. These devices have very low bus currents (+125A/-100A), so they present a true 1/8 unit load to the RS-485 bus. This allows up to 256 transceivers on the network without violating the RS-485 specification's 32 unit load maximum, and without using repeaters. For example, in a remote utility meter reading system, individual meter readings are r
+K
+F https://www.renesas.com/en-us/www/doc/datasheet/isl3170e-71e-72e-73e-74e-75e-76e-77e-78e.pdf
+$ENDCMP
+#
+#End Doc Library

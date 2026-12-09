@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP TLP265J_T7-TPL,E
+D Triac & SCR Output Optocouplers X36PBF Triac Couplr Trigger Currnt 100C
+K
+F http://toshiba.semicon-storage.com/info/docget.jsp?did=13730&prodName=TLP265J
+$ENDCMP
+#
+#End Doc Library

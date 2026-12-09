@@ -1,0 +1,148 @@
+
+(kicad_symbol_lib (version 20211014) (generator kicad_symbol_editor)
+  (symbol "PDTC114EU,115" (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+    (property "Reference" "Q" (id 0) (at -7.6255 10.6757 0)
+      (effects (font (size 1.27 1.27)) (justify bottom left))
+    )
+    (property "Value" "PDTC114EU,115" (id 1) (at -7.62717 -13.2204 0)
+      (effects (font (size 1.27 1.27)) (justify bottom left))
+    )
+    (property "Footprint" "SOT65P210X110-3N" (id 2) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "STANDARD" "IPC-7351B" (id 4) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "MANUFACTURER" "NEXPERIA" (id 5) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "PARTREV" "12" (id 6) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (symbol "PDTC114EU,115_0_0"
+      (polyline
+        (pts (xy -5.588 2.54) (xy -5.08 3.81)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -5.08 3.81) (xy -4.318 1.27)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -4.318 1.27) (xy -3.556 3.81)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -3.556 3.81) (xy -2.794 1.27)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -2.794 1.27) (xy -2.286 2.54)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -2.286 2.54) (xy -0.508 2.54)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -0.508 2.54) (xy -0.508 1.27)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -0.508 2.54) (xy 1.27 2.54)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 1.27 3.302) (xy 1.27 4.318)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 1.27 2.54) (xy 1.27 1.778)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 1.27 1.778) (xy 1.27 1.27)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 1.27 2.54) (xy 1.27 3.302)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 1.27 3.302) (xy 2.54 3.81)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 2.54 3.81) (xy 2.54 7.62)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 2.54 7.62) (xy 5.08 7.62)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 1.27 1.778) (xy 2.54 1.27)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 2.54 1.27) (xy 2.286 1.778)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 2.286 1.778) (xy 2.032 1.27)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 2.032 1.27) (xy 2.54 1.27)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 2.54 1.27) (xy 2.54 -4.572)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 2.54 -4.572) (xy 2.54 -7.62)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 2.54 -7.62) (xy 5.08 -7.62)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -0.508 1.27) (xy 0.762 0.762)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 0.762 0.762) (xy -1.778 -0.254)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -1.778 -0.254) (xy 0.762 -1.016)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 0.762 -1.016) (xy -1.778 -1.778)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -1.778 -1.778) (xy -0.508 -2.286)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -0.508 -2.286) (xy -0.508 -4.572)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -0.508 -4.572) (xy 2.54 -4.572)) (stroke (width 0.254))
+      )
+      (text "R1" (at -5.08557 4.44988 0)
+        (effects (font (size 1.27139 1.27139)) (justify bottom left))
+      )
+      (text "R2" (at -4.0643 -2.15916 0)
+        (effects (font (size 1.27009 1.27009)) (justify bottom left))
+      )
+      (polyline
+        (pts (xy -5.588 2.54) (xy -7.62 2.54)) (stroke (width 0.254))
+      )
+      (rectangle (start -7.62 -10.16) (end 5.08 10.16)
+        (stroke (width 0.254)) (fill (type background))
+      )
+      (pin output line (at 10.16 7.62 180.0) (length 5.08)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "3"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin power_in line (at 10.16 -7.62 180.0) (length 5.08)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "2"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin input line (at -12.7 2.54 0) (length 5.08)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "1"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+    )
+  )
+)

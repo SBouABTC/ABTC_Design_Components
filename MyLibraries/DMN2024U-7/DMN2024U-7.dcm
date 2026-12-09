@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP DMN2024U-7
+D N-Channel 20 V 6.8A (Ta) 800mW Surface Mount SOT-23-3
+K
+F https://www.diodes.com/assets/Datasheets/DMN2024U.pdf
+$ENDCMP
+#
+#End Doc Library

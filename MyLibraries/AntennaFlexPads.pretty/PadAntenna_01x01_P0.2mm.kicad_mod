@@ -1,0 +1,74 @@
+(footprint "PadAntenna_01x01_P0.2mm"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Through hole straight pin header, 1x01, 1.00mm pitch, single row")
+	(tags "Through hole pin header THT 1x01 1.00mm single row")
+	(property "Reference" "REF**"
+		(at -2.4 -2.8 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "ad8914fb-17cd-4a28-a76b-be2229d693f8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "PadAntenna_01x01_P0.2mm"
+		(at 0 3.1 0)
+		(layer "F.Fab")
+		(uuid "b382c0ee-4205-4253-becb-360e964c2bbe")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6f7ee060-9b19-4059-8e83-d4e4eda4fde4")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c0cda3b5-a67e-4adc-a00f-9ca0bc944217")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(pad "1" smd rect
+		(at 0 0)
+		(size 0.2 2.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c97b0cd5-87af-485d-99de-2d0450093bf3")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Connector_PinHeader_1.00mm.3dshapes/PinHeader_1x01_P1.00mm_Vertical.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

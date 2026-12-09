@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP HHM1595A1
+D Signal Conditioning 50/100ohm 3-8GHz Ultrawideband Balun
+K
+F https://product.tdk.com/system/files/dam/doc/product/rf/rf/balun/catalog/rf_balun_hhm1595a1_en.pdf
+$ENDCMP
+#
+#End Doc Library

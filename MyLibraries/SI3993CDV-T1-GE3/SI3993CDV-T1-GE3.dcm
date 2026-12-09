@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP SI3993CDV-T1-GE3
+D Dual P-Channel MOSFET, 2.3 A, 30 V, 6-Pin TSOP Vishay SI3993CDV-T1-GE3
+K
+F https://www.vishay.com/docs/67331/si3993cdv.pdf
+$ENDCMP
+#
+#End Doc Library

@@ -1,0 +1,116 @@
+(footprint "Custon_Pin_Test_1x03 1mm"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0.015 -2.33 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "42033cce-e7a0-46c7-8cf9-2160d6bfd71a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Custon_Pin_Test_1x03 1mm"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "4684c0b7-911e-4463-be35-561b5bf701a9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ba289c6f-95b9-4841-aa8a-360cc76e6bce")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "be2124c0-a6d6-4463-bf9d-2fd36436222c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -1.005 -1.56)
+		(end 1.165 -1.56)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "59db9306-5f79-4444-a38c-9189b45c059f")
+	)
+	(fp_line
+		(start 1.165 -1.56)
+		(end 1.165 -0.555)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "32b04281-f995-4d61-ad56-a14e0bb08206")
+	)
+	(fp_line
+		(start 1.165 -0.555)
+		(end -1.07 -0.555)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4a6b154a-ceb3-4919-8b7d-f63e10fe5385")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "a5a95607-9798-4104-a49d-26d3b92055e3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at 0.06 -1.095)
+		(size 1.75 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "27e73a6e-f196-436d-ae5c-33862caca8e8")
+	)
+	(pad "2" smd rect
+		(at 0.06 -0.095 180)
+		(size 1.75 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "7aaa1a33-03e5-484e-9633-39b1c7c14f0c")
+	)
+	(pad "3" smd rect
+		(at 0.06 0.905)
+		(size 1.75 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ce69e2a5-8124-4661-829e-5813cf573422")
+	)
+	(embedded_fonts no)
+)

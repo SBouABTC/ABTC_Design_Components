@@ -1,0 +1,30 @@
+EESchema-LIBRARY Version 2.3
+#encoding utf-8
+#SamacSys ECAD Model LG_L29K-G2J1-24
+#/18021119/1327196/2.50/2/3/LED
+DEF LG_L29K-G2J1-24 LED 0 30 Y Y 1 F N
+F0 "LED" 500 350 50 H V L BNN
+F1 "LG_L29K-G2J1-24" 500 250 50 H V L BNN
+F2 "LGL29KG2J124" 500 150 50 H I L BNN
+F3 "https://look.ams-osram.com/m/19ee86b3ae0ee95b/original/LG-L29K.pdf" 500 50 50 H I L BNN
+F4 "Standard LEDs - SMD Green, 570nm 12mcd, 2mA" 500 -50 50 H I L BNN "Description"
+F5 "0.67" 500 -150 50 H I L BNN "Height"
+F6 "720-LGL29KG2J124Z" 500 -250 50 H I L BNN "Mouser Part Number"
+F7 "https://www.mouser.co.uk/ProductDetail/ams-OSRAM/LG-L29K-G2J1-24?qs=%252BEew9%252B0nqrDT522vbrqDjw%3D%3D" 500 -350 50 H I L BNN "Mouser Price/Stock"
+F8 "ams OSRAM" 500 -450 50 H I L BNN "Manufacturer_Name"
+F9 "LG L29K-G2J1-24" 500 -550 50 H I L BNN "Manufacturer_Part_Number"
+DRAW
+X ~ 1 0 0 100 R 50 50 0 0 P
+X ~ 2 600 0 100 L 50 50 0 0 P
+P 2 0 1 6 200 100 200 -100 N
+P 2 0 1 6 250 100 150 200 N
+P 2 0 1 6 350 100 250 200 N
+P 2 0 1 6 100 0 200 0 N
+P 2 0 1 6 400 0 500 0 N
+P 4 0 1 10 200 0 400 100 400 -100 200 0 F
+P 4 0 1 10 210 170 180 140 150 200 210 170 F
+P 4 0 1 10 310 170 280 140 250 200 310 170 F
+ENDDRAW
+ENDDEF
+#
+#End Library

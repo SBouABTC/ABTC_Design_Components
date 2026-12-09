@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP ANT2525B00DT1516S
+D Antennas 20MHz 1575-1606MHz GPS & GLONASS
+K
+F https://productfinder.pulseelectronics.com/api/open/part-attachments/datasheet/ANT2525B00DT1516S
+$ENDCMP
+#
+#End Doc Library

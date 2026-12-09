@@ -1,0 +1,27 @@
+EESchema-LIBRARY Version 2.3
+#encoding utf-8
+#SamacSys ECAD Model TCK106AG,LF
+#/973544/793702/2.50/4/3/Integrated Circuit
+DEF TCK106AG,LF IC 0 30 Y Y 1 F N
+F0 "IC" 1150 300 50 H V L CNN
+F1 "TCK106AG,LF" 1150 200 50 H V L CNN
+F2 "BGA4C40P2X2_79X79X59" 1150 100 50 H I L CNN
+F3 "https://toshiba.semicon-storage.com/info/docget.jsp?did=30131&prodName=TCK106AG" 1150 0 50 H I L CNN
+F4 "Power Switch ICs - Power Distribution Load Switch IC 1.0 A Load Switch IC with Slew Rate Control Driver in Ultra Small Package" 1150 -100 50 H I L CNN "Description"
+F5 "0.59" 1150 -200 50 H I L CNN "Height"
+F6 "Toshiba" 1150 -300 50 H I L CNN "Manufacturer_Name"
+F7 "TCK106AG,LF" 1150 -400 50 H I L CNN "Manufacturer_Part_Number"
+F8 "757-TCK106AGLF" 1150 -500 50 H I L CNN "Mouser Part Number"
+F9 "https://www.mouser.co.uk/ProductDetail/Toshiba/TCK106AGLF?qs=lX6dEUlT%252BgdlAjab8mTlWw%3D%3D" 1150 -600 50 H I L CNN "Mouser Price/Stock"
+F10 "TCK106AG,LF" 1150 -700 50 H I L CNN "Arrow Part Number"
+F11 "https://www.arrow.com/en/products/tck106aglf/toshiba?region=nac" 1150 -800 50 H I L CNN "Arrow Price/Stock"
+DRAW
+X VOUT A1 0 0 200 R 50 50 0 0 P
+X VIN A2 0 -100 200 R 50 50 0 0 P
+X GND B1 1300 0 200 L 50 50 0 0 P
+X CONTROL B2 1300 -100 200 L 50 50 0 0 P
+P 5 0 1 6 200 100 1100 100 1100 -200 200 -200 200 100 N
+ENDDRAW
+ENDDEF
+#
+#End Library

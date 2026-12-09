@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP SIA527DJ-T1-GE3
+D MOSFET -12V Vds 8V Vgs SC-70 N&P PAIR
+K
+F http://www.vishay.com/docs/64162/sia527dj.pdf
+$ENDCMP
+#
+#End Doc Library

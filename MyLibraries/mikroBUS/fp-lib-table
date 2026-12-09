@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "mikroBUS")(type "KiCad")(uri "${KIPRJMOD}/mikroBUS.pretty")(options "")(descr "mikroBUS host socket footprints"))
+)

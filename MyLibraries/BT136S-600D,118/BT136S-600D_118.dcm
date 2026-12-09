@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP BT136S-600D,118
+D Triacs TAPE13 TRIAC
+K
+F https://datasheet.datasheetarchive.com/originals/distributors/Datasheets_SAMA/a0f56c27b61bfd9afc23b59193dcdf26.pdf
+$ENDCMP
+#
+#End Doc Library

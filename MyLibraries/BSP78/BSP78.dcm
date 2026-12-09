@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP BSP78
+D BSP78, Intelligent Power Switch Low Side Switch, 4A, -0.2  10V, 2-channel, 4-Pin, PG-SOT223-4
+K
+F https://www.infineon.com/dgdl/Infineon-BSP78-DS-v01_03-EN.pdf?fileId=5546d4625a888733015aaddd91c74c39
+$ENDCMP
+#
+#End Doc Library

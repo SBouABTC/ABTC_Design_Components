@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="980" viewBox="0 0 760 980">
+<defs><pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="10" stroke="#d07070" stroke-width="3"/></pattern></defs>
+<rect width="100%" height="100%" fill="white"/>
+<text x="380" y="35" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="bold">BlueModule Big — footprint top view</text>
+<rect x="114.50" y="44.00" width="531.00" height="277.20" fill="url(#hatch)" stroke="#b00020" stroke-width="2"/>
+<rect x="114.50" y="44.00" width="531.00" height="792.00" fill="none" stroke="#202020" stroke-width="3"/>
+<text x="380.00" y="182.60" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#8b0000">ANTENNA KEEP-OUT</text>
+<rect x="100.10" y="414.67" width="28.80" height="16.20" rx="2" fill="#f2b632" stroke="#6b4b00" stroke-width="1"/>
+<text x="92.10" y="427.77" text-anchor="end" font-family="monospace" font-size="13">1 P2_10</text>
+<rect x="100.10" y="436.27" width="28.80" height="16.20" rx="2" fill="#d49a24" stroke="#6b4b00" stroke-width="1"/>
+<text x="92.10" y="449.37" text-anchor="end" font-family="monospace" font-size="13">2 P0_01</text>
+<rect x="100.10" y="457.87" width="28.80" height="16.20" rx="2" fill="#d49a24" stroke="#6b4b00" stroke-width="1"/>
+<text x="92.10" y="470.97" text-anchor="end" font-family="monospace" font-size="13">3 P2_07</text>
+<rect x="100.10" y="479.47" width="28.80" height="16.20" rx="2" fill="#d49a24" stroke="#6b4b00" stroke-width="1"/>
+<text x="92.10" y="492.57" text-anchor="end" font-family="monospace" font-size="13">4 P2_09</text>
+<rect x="100.10" y="501.07" width="28.80" height="16.20" rx="2" fill="#d49a24" stroke="#6b4b00" stroke-width="1"/>
+<text x="92.10" y="514.17" text-anchor="end" font-family="monospace" font-size="13">5 SWDIO</text>
+<rect x="100.10" y="522.67" width="28.80" height="16.20" rx="2" fill="#d49a24" stroke="#6b4b00" stroke-width="1"/>
+<text x="92.10" y="535.77" text-anchor="end" font-family="monospace" font-size="13">6 SWCLK</text>
+<rect x="100.10" y="544.27" width="28.80" height="16.20" rx="2" fill="#d49a24" stroke="#6b4b00" stroke-width="1"/>
+<text x="92.10" y="557.37" text-anchor="end" font-family="monospace" font-size="13">7 NRESET</text>
+<rect x="100.10" y="565.87" width="28.80" height="16.20" rx="2" fill="#d49a24" stroke="#6b4b00" stroke-width="1"/>
+<text x="92.10" y="578.97" text-anchor="end" font-family="monospace" font-size="13">8 P0_02</text>
+<rect x="100.10" y="587.47" width="28.80" height="16.20" rx="2" fill="#d49a24" stroke="#6b4b00" stroke-width="1"/>
+<text x="92.10" y="600.57" text-anchor="end" font-family="monospace" font-size="13">9 GND</text>
+<rect x="100.10" y="609.07" width="28.80" height="16.20" rx="2" fill="#d49a24" stroke="#6b4b00" stroke-width="1"/>
+<text x="92.10" y="622.17" text-anchor="end" font-family="monospace" font-size="13">10 P2_08</text>
+<rect x="100.10" y="630.67" width="28.80" height="16.20" rx="2" fill="#d49a24" stroke="#6b4b00" stroke-width="1"/>
+<text x="92.10" y="643.77" text-anchor="end" font-family="monospace" font-size="13">11 GND</text>
+<rect x="100.10" y="652.27" width="28.80" height="16.20" rx="2" fill="#d49a24" stroke="#6b4b00" stroke-width="1"/>
+<text x="92.10" y="665.37" text-anchor="end" font-family="monospace" font-size="13">12 P1_12</text>
+<rect x="100.10" y="673.87" width="28.80" height="16.20" rx="2" fill="#d49a24" stroke="#6b4b00" stroke-width="1"/>
+<text x="92.10" y="686.97" text-anchor="end" font-family="monospace" font-size="13">13 P1_09</text>
+<rect x="100.10" y="695.47" width="28.80" height="16.20" rx="2" fill="#d49a24" stroke="#6b4b00" stroke-width="1"/>
+<text x="92.10" y="708.57" text-anchor="end" font-family="monospace" font-size="13">14 P1_10</text>
+<rect x="100.10" y="717.07" width="28.80" height="16.20" rx="2" fill="#d49a24" stroke="#6b4b00" stroke-width="1"/>
+<text x="92.10" y="730.17" text-anchor="end" font-family="monospace" font-size="13">15 P2_06</text>
+<rect x="100.10" y="738.67" width="28.80" height="16.20" rx="2" fill="#d49a24" stroke="#6b4b00" stroke-width="1"/>
+<text x="92.10" y="751.77" text-anchor="end" font-family="monospace" font-size="13">16 P0_00</text>
+<rect x="100.10" y="760.27" width="28.80" height="16.20" rx="2" fill="#d49a24" stroke="#6b4b00" stroke-width="1"/>
+<text x="92.10" y="773.37" text-anchor="end" font-family="monospace" font-size="13">17 VCC</text>
+<rect x="631.10" y="760.27" width="28.80" height="16.20" rx="2" fill="#d49a24" stroke="#6b4b00" stroke-width="1"/>
+<text x="667.90" y="773.37" text-anchor="start" font-family="monospace" font-size="13">18 GND</text>
+<rect x="631.10" y="738.67" width="28.80" height="16.20" rx="2" fill="#d49a24" stroke="#6b4b00" stroke-width="1"/>
+<text x="667.90" y="751.77" text-anchor="start" font-family="monospace" font-size="13">19 UWB_IO7</text>
+<rect x="631.10" y="717.07" width="28.80" height="16.20" rx="2" fill="#d49a24" stroke="#6b4b00" stroke-width="1"/>
+<text x="667.90" y="730.17" text-anchor="start" font-family="monospace" font-size="13">20 UWB_IO6</text>
+<rect x="631.10" y="695.47" width="28.80" height="16.20" rx="2" fill="#d49a24" stroke="#6b4b00" stroke-width="1"/>
+<text x="667.90" y="708.57" text-anchor="start" font-family="monospace" font-size="13">21 UWB_IO5</text>
+<rect x="631.10" y="673.87" width="28.80" height="16.20" rx="2" fill="#d49a24" stroke="#6b4b00" stroke-width="1"/>
+<text x="667.90" y="686.97" text-anchor="start" font-family="monospace" font-size="13">22 UWB_IO4</text>
+<rect x="631.10" y="652.27" width="28.80" height="16.20" rx="2" fill="#d49a24" stroke="#6b4b00" stroke-width="1"/>
+<text x="667.90" y="665.37" text-anchor="start" font-family="monospace" font-size="13">23 UWB_IO3</text>
+<rect x="631.10" y="630.67" width="28.80" height="16.20" rx="2" fill="#d49a24" stroke="#6b4b00" stroke-width="1"/>
+<text x="667.90" y="643.77" text-anchor="start" font-family="monospace" font-size="13">24 UWB_IO2</text>
+<rect x="631.10" y="609.07" width="28.80" height="16.20" rx="2" fill="#d49a24" stroke="#6b4b00" stroke-width="1"/>
+<text x="667.90" y="622.17" text-anchor="start" font-family="monospace" font-size="13">25 UWB_IO1</text>
+<rect x="631.10" y="587.47" width="28.80" height="16.20" rx="2" fill="#d49a24" stroke="#6b4b00" stroke-width="1"/>
+<text x="667.90" y="600.57" text-anchor="start" font-family="monospace" font-size="13">26 UWB_IO0</text>
+<rect x="631.10" y="565.87" width="28.80" height="16.20" rx="2" fill="#d49a24" stroke="#6b4b00" stroke-width="1"/>
+<text x="667.90" y="578.97" text-anchor="start" font-family="monospace" font-size="13">27 P0_03</text>
+<rect x="631.10" y="544.27" width="28.80" height="16.20" rx="2" fill="#d49a24" stroke="#6b4b00" stroke-width="1"/>
+<text x="667.90" y="557.37" text-anchor="start" font-family="monospace" font-size="13">28 P1_13</text>
+<rect x="631.10" y="522.67" width="28.80" height="16.20" rx="2" fill="#d49a24" stroke="#6b4b00" stroke-width="1"/>
+<text x="667.90" y="535.77" text-anchor="start" font-family="monospace" font-size="13">29 GND</text>
+<rect x="631.10" y="501.07" width="28.80" height="16.20" rx="2" fill="#d49a24" stroke="#6b4b00" stroke-width="1"/>
+<text x="667.90" y="514.17" text-anchor="start" font-family="monospace" font-size="13">30 P1_02</text>
+<rect x="631.10" y="479.47" width="28.80" height="16.20" rx="2" fill="#d49a24" stroke="#6b4b00" stroke-width="1"/>
+<text x="667.90" y="492.57" text-anchor="start" font-family="monospace" font-size="13">31 P0_04</text>
+<rect x="631.10" y="457.87" width="28.80" height="16.20" rx="2" fill="#d49a24" stroke="#6b4b00" stroke-width="1"/>
+<text x="667.90" y="470.97" text-anchor="start" font-family="monospace" font-size="13">32 VBAT</text>
+<rect x="631.10" y="436.27" width="28.80" height="16.20" rx="2" fill="#d49a24" stroke="#6b4b00" stroke-width="1"/>
+<text x="667.90" y="449.37" text-anchor="start" font-family="monospace" font-size="13">33 P1_03</text>
+<rect x="631.10" y="414.67" width="28.80" height="16.20" rx="2" fill="#d49a24" stroke="#6b4b00" stroke-width="1"/>
+<text x="667.90" y="427.77" text-anchor="start" font-family="monospace" font-size="13">34 VCC</text>
+<line x1="372.0" y1="440.0" x2="388.0" y2="440.0" stroke="#0060a8" stroke-width="2"/><line x1="380.0" y1="432.0" x2="380.0" y2="448.0" stroke="#0060a8" stroke-width="2"/>
+<text x="380" y="891.00" text-anchor="middle" font-family="sans-serif" font-size="16">29.50 × 44.00 mm · pitch 1.20 mm · host pads 1.60 × 0.90 mm</text>
+<text x="380" y="940" text-anchor="middle" font-family="sans-serif" font-size="14">Pin 1: top-left. Pins 1–17 downward; pins 18–34 upward on the right.</text>
+</svg>

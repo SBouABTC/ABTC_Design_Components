@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP LM3670MF-3.3_NOPB
+D Miniature Step-Down DC-DC Converter for Ultra Low Voltage Circuits
+K
+F http://www.ti.com/lit/gpn/lm3670
+$ENDCMP
+#
+#End Doc Library

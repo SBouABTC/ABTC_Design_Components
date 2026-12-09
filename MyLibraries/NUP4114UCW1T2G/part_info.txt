@@ -1,0 +1,9 @@
+Manufacturer=onsemi
+PartNumber=NUP4114UCW1T2G
+PartCategory=Diode ESD (Uni-directional)
+PackageCategory=Other
+PinCount=6
+Version=1.5
+Released=2022-10-12 05:58:49
+Downloaded=2023-01-19 13:19:00
+3D=Y

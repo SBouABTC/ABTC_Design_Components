@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP STM32F072RBT6TR
+D STMICROELECTRONICS - STM32F072RBT6TR - MCU, 32BIT, CORTEX-M0, 48MHZ, LQFP-64
+K
+F https://www.st.com/resource/en/datasheet/stm32f072rb.pdf
+$ENDCMP
+#
+#End Doc Library

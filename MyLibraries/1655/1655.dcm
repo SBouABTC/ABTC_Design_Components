@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP 1655
+D NeoPixel 5050 RGB LED with Integrated Driver Chip - 10 Pack
+K
+F https://cdn-shop.adafruit.com/product-files/1655/SKC6812RV__12VOP0274E_REV.A1_EN%2812%29.pdf
+$ENDCMP
+#
+#End Doc Library

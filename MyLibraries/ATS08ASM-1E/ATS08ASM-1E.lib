@@ -1,0 +1,29 @@
+EESchema-LIBRARY Version 2.3
+#encoding utf-8
+#SamacSys ECAD Model ATS08ASM-1E
+#/556724/1327196/2.50/2/4/Crystal or Oscillator
+DEF ATS08ASM-1E Y 0 30 Y Y 1 F N
+F0 "Y" 350 250 50 H V L CNN
+F1 "ATS08ASM-1E" 350 150 50 H V L CNN
+F2 "ATS040SM1" 350 50 50 H I L CNN
+F3 "https://www.ctscorp.com/wp-content/uploads/ATS-ATSSM.pdf" 350 -50 50 H I L CNN
+F4 "CTS 8MHz Crystal Unit HC-49/US-SM 2-Pin" 350 -150 50 H I L CNN "Description"
+F5 "4.3" 350 -250 50 H I L CNN "Height"
+F6 "CTS" 350 -350 50 H I L CNN "Manufacturer_Name"
+F7 "ATS08ASM-1E" 350 -450 50 H I L CNN "Manufacturer_Part_Number"
+F8 "774-ATS08ASM-1E" 350 -550 50 H I L CNN "Mouser Part Number"
+F9 "https://www.mouser.co.uk/ProductDetail/CTS-Electronic-Components/ATS08ASM-1E?qs=tjlMjqRIEYSoOC%2FyJ4%2Frjw%3D%3D" 350 -650 50 H I L CNN "Mouser Price/Stock"
+F10 "ATS08ASM-1E" 350 -750 50 H I L CNN "Arrow Part Number"
+F11 "https://www.arrow.com/en/products/ats08asm-1e/cts" 350 -850 50 H I L CNN "Arrow Price/Stock"
+DRAW
+X ~ 1 0 0 100 R 50 50 0 0 P
+X ~ 2 400 0 100 L 50 50 0 0 P
+P 2 0 1 6 120 100 120 -100 N
+P 2 0 1 6 280 100 280 -100 N
+P 5 0 1 6 160 140 160 -140 240 -140 240 140 160 140 N
+P 2 0 1 6 280 0 300 0 N
+P 2 0 1 6 120 0 100 0 N
+ENDDRAW
+ENDDEF
+#
+#End Library

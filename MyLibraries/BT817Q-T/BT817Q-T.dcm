@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP BT817Q-T
+D Video ICs EVE Capacitive Touch ASTC 2G 5 Touch
+K
+F https://brtchip.com/wp-content/uploads/Support/Documentation/Datasheets/ICs/EVE/DS_BT817_8.pdf
+$ENDCMP
+#
+#End Doc Library

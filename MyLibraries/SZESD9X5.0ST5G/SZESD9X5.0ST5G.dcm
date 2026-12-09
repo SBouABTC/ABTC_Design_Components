@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP SZESD9X5.0ST5G
+D SZ Prefix for Automotive and Other Applications Requiring Unique Site and Control Change Requirements; Small Body Outline Dimensions: 0.039 x 0.024 (1.0 mm x 0.60 mm); Low Body Height: 0.017 (0.43 mm) Max; Standoff Voltage: 3.3 V 12 V; Low Leakage; Response Time is Typically < 1 ns; ESD Rating of Class 3 (> 16 kV) per Human Body Model; IEC6100042 Level 4 ESD Protection; These are PbFree Devices
+K
+F https://www.onsemi.com/pub/Collateral/ESD9X3.3ST5G-D.PDF
+$ENDCMP
+#
+#End Doc Library

@@ -1,0 +1,9 @@
+Manufacturer=ECS
+PartNumber=ECS-.327-12.5-34S-TR9
+PartCategory=Crystal or Oscillator
+PackageCategory=Other
+PinCount=2
+Version=1.6
+Released=2023-03-04 06:00:37
+Downloaded=2023-06-20 07:30:47
+3D=N

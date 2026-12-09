@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP MAX40200AUK+T
+D Ultra-Tiny Micropower, 1A Ideal Diode with Ultra-Low Voltage Drop
+K
+F https://www.analog.com/MAX40200/datasheet
+$ENDCMP
+#
+#End Doc Library

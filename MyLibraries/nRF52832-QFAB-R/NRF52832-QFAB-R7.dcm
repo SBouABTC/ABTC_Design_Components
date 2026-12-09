@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP NRF52832-QFAB-R7
+D RF System on a Chip - SoC Bluetooth 4.2 & 5 NFC tag QFN 48
+K
+F https://componentsearchengine.com/Datasheets/1/nRF52832-QFAB-R7.pdf
+$ENDCMP
+#
+#End Doc Library

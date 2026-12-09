@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP PR02000201201JR500
+D Vishay PR0200 Series Axial Metal Film Resistor 1.2k +/-5% 2W +/-250ppm/K
+K
+F http://www.vishay.com/docs/28729/pr010203.pdf
+$ENDCMP
+#
+#End Doc Library

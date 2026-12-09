@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP PDTC143ZQC-QZ
+D Digital Transistors 50 V, 100 mA NPN resistor-equipped transistor; R1 = 4.7 kohm, R2 = 47  kohm
+K
+F https://assets.nexperia.com/documents/data-sheet/PDTC143X_TO_124XQC-Q_SER.pdf
+$ENDCMP
+#
+#End Doc Library

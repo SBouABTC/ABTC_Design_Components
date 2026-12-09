@@ -1,0 +1,2 @@
+This generated KiCad library is dedicated to the public domain under CC0 1.0.
+The mikroBUS name and standard are associated with MikroElektronika. This is an independent implementation based on public manufacturer documentation.

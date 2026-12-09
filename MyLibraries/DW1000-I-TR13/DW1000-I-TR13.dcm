@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP DW1000-I-TR13
+D 3.5 - 6.5 GHz Ultra-Wideband (UWB) Transceiver IC with 1 Antenna Port
+K
+F https://www.qorvo.com/products/d/da007946
+$ENDCMP
+#
+#End Doc Library

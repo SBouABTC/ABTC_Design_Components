@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP FM4002-W
+D Rectifiers 1N4002 1A 100V GP
+K
+F https://www.mouser.co.uk/datasheet/2/345/fm4001-fm4007-1113844.pdf
+$ENDCMP
+#
+#End Doc Library

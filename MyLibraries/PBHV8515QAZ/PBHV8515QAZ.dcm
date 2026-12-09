@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP PBHV8515QAZ
+D Bipolar (BJT) Transistor NPN 150 V 500 mA 75MHz 325 mW Surface Mount DFN1010D-3
+K
+F https://assets.nexperia.com/documents/data-sheet/PBHV8515QA.pdf
+$ENDCMP
+#
+#End Doc Library

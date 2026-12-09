@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "BM_Compact")(type "KiCad")(uri "${KIPRJMOD}/BM_Compact.pretty")(options "")(descr "BlueModule Compact footprint library"))
+)

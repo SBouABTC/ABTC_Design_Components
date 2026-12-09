@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP ANT1818B00BT1516S
+D Antennas 50 Ohms 1575-1602MHz PATCH ANTENNA,GPS
+K
+F https://www.yageo.com/upload/media/product/productsearch/datasheet/wireless/An_18184_GPS_Glonass_SMD_ANT1818B00BT1516S_0.pdf
+$ENDCMP
+#
+#End Doc Library

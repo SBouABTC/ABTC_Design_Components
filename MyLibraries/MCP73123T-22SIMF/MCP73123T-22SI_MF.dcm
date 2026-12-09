@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP MCP73123T-22SI_MF
+D Battery Charge Controller Li-Ion 130mA to 1100mA 3.6V 10-Pin DFN EP T/R
+K
+F https://componentsearchengine.com/Datasheets/1/MCP73123T-22SI_MF.pdf
+$ENDCMP
+#
+#End Doc Library

@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP TCK106AF,LF
+D Power Switch ICs - Power Distribution Load Switch 1A 1.1V to 5.5V
+K
+F http://toshiba.semicon-storage.com/info/docget.jsp?did=53240&prodName=TCK106AF
+$ENDCMP
+#
+#End Doc Library

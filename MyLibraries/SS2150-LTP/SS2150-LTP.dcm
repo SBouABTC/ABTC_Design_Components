@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP SS2150-LTP
+D Schottky Barrier Rectifiers
+K
+F https://www.mccsemi.com/pdf/Products/SS22-L~SS220-L(SMA).pdf
+$ENDCMP
+#
+#End Doc Library

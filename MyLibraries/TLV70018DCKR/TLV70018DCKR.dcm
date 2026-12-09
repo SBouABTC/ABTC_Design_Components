@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP TLV70018DCKR
+D 200-mA, Low-IQ, Low-Dropout Regulator for Portable Devices
+K
+F http://www.ti.com/lit/gpn/tlv700
+$ENDCMP
+#
+#End Doc Library

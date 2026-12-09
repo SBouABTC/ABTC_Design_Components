@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP LM3671LC-1.8_NOPB
+D 2MHz, 600mA Step-Down DC-DC Converter
+K
+F http://www.ti.com/lit/gpn/lm3671
+$ENDCMP
+#
+#End Doc Library

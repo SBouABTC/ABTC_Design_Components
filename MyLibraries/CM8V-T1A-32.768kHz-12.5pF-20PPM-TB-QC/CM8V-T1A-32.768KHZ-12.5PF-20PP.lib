@@ -1,0 +1,29 @@
+EESchema-LIBRARY Version 2.3
+#encoding utf-8
+#SamacSys ECAD Model CM8V-T1A-32.768KHZ-12.5PF-20PPM-TB-QC
+#/1277417/1327196/2.50/2/2/Crystal or Oscillator
+DEF CM8V-T1A-32.768KHZ-12.5PF-20PPM-TB-QC Y 0 30 Y Y 1 F N
+F0 "Y" 350 250 50 H V L CNN
+F1 "CM8V-T1A-32.768KHZ-12.5PF-20PPM-TB-QC" 350 150 50 H V L CNN
+F2 "CM8V32768TA020125" 350 50 50 H I L CNN
+F3 "https://www.microcrystal.com/fileadmin/Media/Products/32kHz/Datasheet/CM8V-T1A.pdf" 350 -50 50 H I L CNN
+F4 "CRYSTAL 32.768KHZ SMD" 350 -150 50 H I L CNN "Description"
+F5 "0.6" 350 -250 50 H I L CNN "Height"
+F6 "Micro Crystal AG" 350 -350 50 H I L CNN "Manufacturer_Name"
+F7 "CM8V-T1A-32.768KHZ-12.5PF-20PPM-TB-QC" 350 -450 50 H I L CNN "Manufacturer_Part_Number"
+F8 "428-203073-MC01" 350 -550 50 H I L CNN "Mouser Part Number"
+F9 "https://www.mouser.co.uk/ProductDetail/Micro-Crystal/CM8V-T1A-32.768kHz-12.5pF-20PPM-TB-QC?qs=7bTaA%2FLYtSY3GmfrHl6WYw%3D%3D" 350 -650 50 H I L CNN "Mouser Price/Stock"
+F10 "" 350 -750 50 H I L CNN "Arrow Part Number"
+F11 "" 350 -850 50 H I L CNN "Arrow Price/Stock"
+DRAW
+X ~ 2 0 0 100 R 50 50 0 0 P
+X ~  400 0 100 L 50 50 0 0 P
+P 2 0 1 6 120 100 120 -100 N
+P 2 0 1 6 280 100 280 -100 N
+P 5 0 1 6 160 140 160 -140 240 -140 240 140 160 140 N
+P 2 0 1 6 280 0 300 0 N
+P 2 0 1 6 120 0 100 0 N
+ENDDRAW
+ENDDEF
+#
+#End Library

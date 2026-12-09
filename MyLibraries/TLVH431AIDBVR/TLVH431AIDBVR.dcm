@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP TLVH431AIDBVR
+D 1% Accuracy Low-Voltage Wide-Operating Current Adjustable Precision Shunt Regulator
+K
+F http://www.ti.com/lit/gpn/tlvh431a
+$ENDCMP
+#
+#End Doc Library

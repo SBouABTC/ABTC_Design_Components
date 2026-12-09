@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP TLV272IDR
+D 550-uA/Ch 3-MHz Rail-to-Rail Output Operational Amplifier
+K
+F http://www.ti.com/lit/gpn/tlv272
+$ENDCMP
+#
+#End Doc Library

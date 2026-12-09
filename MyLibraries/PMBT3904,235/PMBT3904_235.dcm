@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP PMBT3904,235
+D PMBT3904 - NPN switching transistor
+K
+F https://assets.nexperia.com/documents/data-sheet/PMBT3904.pdf
+$ENDCMP
+#
+#End Doc Library

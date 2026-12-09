@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP MX66U1G45GMI00-TR
+D NOR Flash Serial NOR 1.8V 1Gbit x4 I/O SOP-16
+K
+F https://www.mouser.in/datasheet/2/819/MX66U1G45G_2c_1_8V_2c_1Gb_2c_v1_4-3371088.pdf
+$ENDCMP
+#
+#End Doc Library

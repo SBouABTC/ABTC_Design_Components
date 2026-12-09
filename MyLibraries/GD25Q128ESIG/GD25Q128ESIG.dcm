@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP GD25Q128ESIG
+D Uniform Sector Dual and Quad Serial Flash
+K
+F https://www.mouser.in/datasheet/3/1550/1/DS_00480_GD25Q128E_Rev1.2.pdf
+$ENDCMP
+#
+#End Doc Library

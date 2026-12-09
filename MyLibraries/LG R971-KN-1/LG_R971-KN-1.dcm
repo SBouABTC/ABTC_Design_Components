@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP LG_R971-KN-1
+D Standard LEDs - SMD Green, 570nm 26mcd, 20mA
+K
+F http://www.mouser.com/ds/2/311/LG R971 - CHIPLED 0805-318376.pdf
+$ENDCMP
+#
+#End Doc Library

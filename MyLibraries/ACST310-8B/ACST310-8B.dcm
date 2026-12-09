@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP ACST310-8B
+D Triacs Overvoltage protected AC switch
+K
+F https://componentsearchengine.com/Datasheets/1/ACST310-8B.pdf
+$ENDCMP
+#
+#End Doc Library

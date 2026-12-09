@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP AT25XE041B-UUN-T
+D The AT25XE041B is a member of our System Enhancing class of code and data storage solutions. It is designed for all system memory tasks ranging from boot/code shadowing to data logging and includes the 256-byte page Erase feature that enables efficient, lower energy datalogging.
+K
+F https://www.renesas.com/us/en/products/memory-logic/non-volatile-memory/spi-nor-flash/dual-quad-spi-memory/at25xe041b-4mbit-165v-36v-range-spi-serial-flash-memory-dual-read-support-and-low-read-current
+$ENDCMP
+#
+#End Doc Library

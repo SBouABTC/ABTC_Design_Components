@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP 8Y39072005
+D 39 MHz -5ppm, +7ppm Crystal 10pF 35 Ohms 4-SMD, No Lead
+K
+F https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/4999/8Y39072005.pdf
+$ENDCMP
+#
+#End Doc Library

@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP ABM11-143-27.120MHz-T3
+D CERAMICS SMD ULTRA MINIATURE QUARTZ CRYSTAL
+K
+F https://abracon.com/Resonators/ABM11.pdf
+$ENDCMP
+#
+#End Doc Library

@@ -1,0 +1,232 @@
+(footprint "G5LE-14_SPDT"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "G5LE-14")
+	(tags "Relay or Contactor")
+	(property "Reference" "K**"
+		(at 5.206 -6.027 0)
+		(layer "F.SilkS")
+		(uuid "d28b959c-b875-43d8-9107-f420895f143f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "G5LE-14_SPDT"
+		(at 5.206 -6.027 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "c833a2f5-cf4c-47bf-ac58-9c377ae75569")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0cb38d91-ca80-4b28-b92c-007f638812be")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ade9c1ee-beaa-4ab3-a781-b7db4424bf2e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "92488cc2-8fc6-4c59-84f2-b4bbc6ba8150")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -4.55 -14.25)
+		(end -4.55 2.25)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "be2167dc-290c-4b01-b581-588c0f0ded73")
+	)
+	(fp_line
+		(start -4.55 2.25)
+		(end 17.05 2.25)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ec93fb12-4aee-469f-afa5-f7ec4a1f1fb5")
+	)
+	(fp_line
+		(start 17.05 -14.25)
+		(end -4.55 -14.25)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6634573e-1f30-4fc0-ad9a-a48d500b38cc")
+	)
+	(fp_line
+		(start 17.05 2.25)
+		(end 17.05 -14.25)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ffa534e1-d034-406e-8be3-8d1120bea749")
+	)
+	(fp_circle
+		(center -6.193 -6.301)
+		(end -6.193 -6.082)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "f1e84210-4963-4a9e-8455-a2dfb4b1966a")
+	)
+	(fp_rect
+		(start -5.6 -15.3)
+		(end 18.05 3.1)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill none)
+		(layer "F.CrtYd")
+		(uuid "d86e7f60-ba20-47d1-8067-a050f76c9471")
+	)
+	(fp_line
+		(start -4.55 -14.25)
+		(end 17.05 -14.25)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4e47756a-0a04-4023-95e0-d19ae67437bb")
+	)
+	(fp_line
+		(start -4.55 2.25)
+		(end -4.55 -14.25)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "db18ece3-5e36-449e-ad4a-3f8cf0d33a20")
+	)
+	(fp_line
+		(start 17.05 -14.25)
+		(end 17.05 2.25)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1c4228c2-ab73-43e0-8a21-46a348ab2daf")
+	)
+	(fp_line
+		(start 17.05 2.25)
+		(end -4.55 2.25)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0e7c0bc6-debc-4374-99ec-687ed26740ad")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 5.206 -6.027 0)
+		(layer "F.Fab")
+		(uuid "02a43575-852b-453e-99a5-9944f3cf7ea0")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -2 -6)
+		(size 2.25 2.25)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "86846257-0850-4249-ae3d-13ea4d67cb2b")
+	)
+	(pad "2" thru_hole circle
+		(at 0 0)
+		(size 2.25 2.25)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "17dbd81a-dfd5-478a-81a4-a6adb5ae7669")
+	)
+	(pad "3" thru_hole circle
+		(at 12.2 0)
+		(size 2.25 2.25)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "87583c98-3ad8-4ac8-9e52-b2912b771a78")
+	)
+	(pad "4" thru_hole circle
+		(at 12.2 -12)
+		(size 2.25 2.25)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "5968e288-3921-4b06-bdad-1a64e34eb71b")
+	)
+	(pad "5" thru_hole circle
+		(at 0 -12)
+		(size 2.25 2.25)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "cecd19c2-a062-491e-a761-81523fff979d")
+	)
+	(model "G5LE-14_DC3.stp"
+		(offset
+			(xyz -1.950000018 5.99999991 -0.09000000222)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+)

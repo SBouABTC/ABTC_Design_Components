@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP 0031.8201.G
+D Fuse Holder OGN Fuseholder 5x20
+K
+F https://www.schurter.com/en/datasheet/typ_OGN.pdf
+$ENDCMP
+#
+#End Doc Library

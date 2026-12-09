@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP XC6222B331MR-G
+D LDO Voltage Regulators 700mA High Speed Vltg Reg
+K
+F https://media.digikey.com/pdf/Data%20Sheets/Torex/XC6222.pdf
+$ENDCMP
+#
+#End Doc Library

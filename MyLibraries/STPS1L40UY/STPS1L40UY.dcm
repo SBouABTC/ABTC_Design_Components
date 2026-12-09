@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP STPS1L40UY
+D Schottky Diodes & Rectifiers Auto pwr Schottky 1A 40V VRRM 0.42VF
+K
+F https://www.st.com/resource/en/datasheet/stps1l40-y.pdf
+$ENDCMP
+#
+#End Doc Library

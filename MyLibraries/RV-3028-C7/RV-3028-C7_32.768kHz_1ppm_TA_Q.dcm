@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP RV-3028-C7_32.768kHz_1ppm_TA_QC
+D Real Time Clock 32.768kHz I2C Time Acc. 1ppm
+K
+F https://www.mouser.de/datasheet/2/530/RV_3028_C7-1524919.pdf
+$ENDCMP
+#
+#End Doc Library

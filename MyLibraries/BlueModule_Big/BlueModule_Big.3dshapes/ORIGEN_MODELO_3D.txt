@@ -1,0 +1,14 @@
+Modelo: 3D_BM_Big.step
+Fuente: STEP exportado desde BlueModule_Big.kicad_pcb
+
+El STEP original usaba coordenadas absolutas de la PCB:
+  Centro X:  158.5600025 mm
+  Centro Y STEP: -91.6576870 mm
+
+Para alinearlo con el footprint se trasladaron las colocaciones de ensamblaje:
+  dX = -158.5600025 mm
+  dY = +91.6576870 mm
+  dZ = 0 mm
+
+El modelo resultante está centrado en XY y conserva la cara inferior de la PCB en Z=0.
+El footprint lo referencia con offset, escala y rotación nulos.

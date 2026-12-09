@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP AU-12.288MBE-T
+D 12.288 MHz XO (Standard) CMOS Oscillator 3.3V Enable/Disable 4-SMD, No Lead
+K
+F http://www.txccrystal.com/images/pdf/au.pdf
+$ENDCMP
+#
+#End Doc Library

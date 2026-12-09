@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP LQM2HPN3R3MGCL
+D Murata LQM2HP_GC Series 3300 nH +/-20% Ferrite Multilayer SMD Inductor, 1008 Case, SRF: 0.03GHz 1000mA dc 200m Rdc
+K
+F https://search.murata.co.jp/Ceramy/image/img/P02/JELF243B-0025.pdf
+$ENDCMP
+#
+#End Doc Library

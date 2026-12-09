@@ -1,0 +1,242 @@
+(footprint "CAPPM3216X180N"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "CASE A")
+	(tags "Capacitor Polarised")
+	(property "Reference" "C**"
+		(at 0 -1.9 0)
+		(layer "F.SilkS")
+		(uuid "dfa4caa0-c91b-4979-a544-0301ae154c10")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "CAPPM3216X180N"
+		(at 0 2.2 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "c2530cf5-c13d-4705-92d6-98cd26e0ae17")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5e8d98cb-957b-498e-930e-487dba6640c2")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "34580fdc-7d85-4e90-a47d-c979ae914f72")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "756f8181-0c82-45fd-9986-a2f1e78f5dce")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -3.2 0)
+		(end -2.6 0)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "c9a2a4b2-b179-4efd-8b45-047d37859d5c")
+	)
+	(fp_line
+		(start -2.9 -0.3)
+		(end -2.9 0.3)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "10904e85-8611-4085-80ae-25841405c1ed")
+	)
+	(fp_line
+		(start -2.3 -0.775)
+		(end -2.3 0.775)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "31314c2d-55bc-407c-b859-7132c5a3b2d6")
+	)
+	(fp_line
+		(start -2.3 0.775)
+		(end 1.6 0.775)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c2415ee1-3330-4f93-929f-7189c32c84e9")
+	)
+	(fp_line
+		(start 1.6 -0.775)
+		(end -2.3 -0.775)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "998e852c-e3ac-4ad6-a668-bc5a18dee13d")
+	)
+	(fp_line
+		(start -2.45 -1.1)
+		(end 2.45 -1.1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "add9e8e8-7ec1-49b8-a158-7559bcb0adff")
+	)
+	(fp_line
+		(start -2.45 1.1)
+		(end -2.45 -1.1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ec4e1aaa-a124-4f47-b142-7f264d2d9bc2")
+	)
+	(fp_line
+		(start 2.45 -1.1)
+		(end 2.45 1.1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "0215bed3-391c-4511-9db0-c81e41885b10")
+	)
+	(fp_line
+		(start 2.45 1.1)
+		(end -2.45 1.1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a146de36-59ab-4969-bfa0-a45fe30f2035")
+	)
+	(fp_line
+		(start -1.6 -0.775)
+		(end 1.6 -0.775)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "57545748-2306-47bf-b22c-d6440eef426c")
+	)
+	(fp_line
+		(start -1.6 -0.125)
+		(end -0.95 -0.775)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e8df2f23-52f6-4b49-8559-9040efbd03c2")
+	)
+	(fp_line
+		(start -1.6 0.775)
+		(end -1.6 -0.775)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "13dc1a7d-e17b-4c6e-a94c-3720d9c966b1")
+	)
+	(fp_line
+		(start 1.6 -0.775)
+		(end 1.6 0.775)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a7f0bdab-a5fb-456a-af5b-2fc1f3d5faf7")
+	)
+	(fp_line
+		(start 1.6 0.775)
+		(end -1.6 0.775)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "542715bb-941b-4283-a0b1-aa69ccfe5416")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0.1 2.1 0)
+		(layer "F.Fab")
+		(uuid "2545d253-a39c-43d4-9cc1-86fe17d544b5")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1.35 0 90)
+		(size 1.3 1.7)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "2bb689a6-e484-42f8-95db-b98c3b5a1c89")
+	)
+	(pad "2" smd rect
+		(at 1.35 0 90)
+		(size 1.3 1.7)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "ea1ce084-a54d-4dcb-9358-05fbf52aa798")
+	)
+	(model "TAJA106K016RNJ.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

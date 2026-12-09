@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP ECS-.327-12.5-34S-TR9
+D Crystals 32.768 KHz 12.5 pF +/-20 ppm ECX-34S -40 - +125C 3215 RoHS Compliant
+K
+F https://ecsxtal.com/store/pdf/ECX_34S.pdf
+$ENDCMP
+#
+#End Doc Library

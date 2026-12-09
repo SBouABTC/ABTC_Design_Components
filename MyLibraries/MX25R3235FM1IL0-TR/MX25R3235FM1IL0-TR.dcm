@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP MX25R3235FM1IL0-TR
+D NOR Flash Serial NOR 1.65V-3.6V 32Mbit x4 I/O SOP-8 150mil
+K
+F https://www.macronix.com/Lists/Datasheet/Attachments/8755/MX25R3235F,%20Wide%20Range,%2032Mb,%20v1.8.pdf
+$ENDCMP
+#
+#End Doc Library

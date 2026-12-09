@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP M52-5000745
+D 1.27mm (0.05") Pitch SIL Vertical Throughboard Socket Assembly, 4.6mm height, gold, 7 contacts
+K
+F https://cdn.harwin.com/pdfs/M52-500.pdf
+$ENDCMP
+#
+#End Doc Library

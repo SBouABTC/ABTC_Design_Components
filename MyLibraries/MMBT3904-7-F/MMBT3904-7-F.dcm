@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP MMBT3904-7-F
+D Bipolar Transistors - BJT 40V NPN SS Trans 60Vceo 6Vebo 200mA
+K
+F https://www.diodes.com//assets/Datasheets/MMBT3904.pdf
+$ENDCMP
+#
+#End Doc Library

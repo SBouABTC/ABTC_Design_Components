@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP XRCGB32M000F0Z00R0
+D Crystal 32MHz +/-100ppm (Tol) +/-100ppm (Stability) 6pF 100Ohm 4-Pin SMD T/R
+K
+F https://componentsearchengine.com/Datasheets/1/XRCGB32M000F0Z00R0.pdf
+$ENDCMP
+#
+#End Doc Library

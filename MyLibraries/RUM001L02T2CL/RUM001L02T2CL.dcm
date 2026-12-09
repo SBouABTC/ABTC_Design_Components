@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP RUM001L02T2CL
+D MOSFET,N-channel,20V,100mA,SOT723 ROHM RUM001L02T2CL N-channel MOSFET Transistor, +/-100 mA, 20 V, 3-Pin SOT-723
+K
+F https://www.mouser.com/ds/2/348/rum001l02t2cl-e-1018338.pdf
+$ENDCMP
+#
+#End Doc Library

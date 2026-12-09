@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP PMSTA06,115
+D Bipolar Transistors - BJT PMSTA06/SOT323/SC-70
+K
+F https://assets.nexperia.com/documents/data-sheet/PMSTA05_06.pdf
+$ENDCMP
+#
+#End Doc Library

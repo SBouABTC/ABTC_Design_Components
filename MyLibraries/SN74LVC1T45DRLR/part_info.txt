@@ -1,0 +1,9 @@
+Manufacturer=Texas Instruments
+PartNumber=SN74LVC1T45DRLR
+PartCategory=Integrated Circuit
+PackageCategory=SO Transistor Flat Lead
+PinCount=6
+Version=2.1
+Released=2017-07-30 10:43:41
+Downloaded=2023-01-13 17:09:04
+3D=Y

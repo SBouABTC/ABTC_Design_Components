@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP PB134005
+D SPST-NO PCB Mount Non-Latching Relay Through Hole, 5V dc
+K
+F https://www.te.com/commerce/DocumentDelivery/DDEController?Action=showdoc&DocId=Data+Sheet%7FPB%7F0119%7Fpdf%7FEnglish%7FENG_DS_PB_0119.pdf%7F1415030-1
+$ENDCMP
+#
+#End Doc Library

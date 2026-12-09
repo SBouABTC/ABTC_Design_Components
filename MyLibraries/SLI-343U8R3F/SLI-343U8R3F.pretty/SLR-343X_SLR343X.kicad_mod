@@ -1,0 +1,168 @@
+(footprint "SLR-343X_SLR343X"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "SLI-343x8")
+	(tags "LED")
+	(property "Reference" "LED**"
+		(at -0.1 3.2 0)
+		(layer "F.SilkS")
+		(uuid "434173f0-3222-4851-92e7-35212f16aea5")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "SLR-343X/SLR343X"
+		(at 0 -3.85 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "e1e9d7f1-00dc-41ac-8029-c8c760722212")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e020bb3d-d6fc-45d6-b864-f8c2167923b9")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3bd8dc8a-5f2c-4e7f-bf57-6304a9dff73f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "62d8053f-cb82-47fc-9784-c87382d1c2fd")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -4.1 0)
+		(end -2.6 0)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a92b1380-7699-4ec2-9a38-df170ffc18c6")
+	)
+	(fp_line
+		(start -3.35 0.75)
+		(end -3.35 -0.75)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "691d0af3-c8cc-4460-b625-ef1d7c2e520a")
+	)
+	(fp_line
+		(start -1.09886 1.55)
+		(end 1.09886 1.55)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b60f6baa-a54f-4344-bf1a-a0d1acda0a46")
+	)
+	(fp_arc
+		(start -1.386709 -1.29886)
+		(mid -0.000781 -1.9)
+		(end 1.38564 -1.3)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1f542772-526f-4147-8791-764aac433189")
+	)
+	(fp_line
+		(start -1.09886 1.55)
+		(end 1.09886 1.55)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7fef817b-f1c7-4c9e-b14a-b9c4eb22c720")
+	)
+	(fp_arc
+		(start -1.09886 1.55)
+		(mid -0.000516 -1.899998)
+		(end 1.099702 1.549402)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7874ce50-dd43-432f-ac0f-db8970dc78e7")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -0.387 -0.049 0)
+		(layer "F.Fab")
+		(uuid "3a2ffe60-46c6-47d7-975a-797a815a1289")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 1.25 0)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "44cc8484-d8e4-412b-acb8-8592ec39231f")
+	)
+	(pad "2" thru_hole circle
+		(at -1.25 0)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ba17847e-dbac-4fbb-940c-aae229ff09a9")
+	)
+	(model "SLI-343U8R3F.stp"
+		(offset
+			(xyz 0.02999999888 -0.1699999992 0.6000000148)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

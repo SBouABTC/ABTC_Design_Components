@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP SMAJ5.0A-TR
+D TVS Diode Uni-Directional SMAJ5.0A-TR 13.4V, 400W, SMA 2-Pin
+K
+F https://www.st.com/resource/en/datasheet/smaj10ca.pdf
+$ENDCMP
+#
+#End Doc Library

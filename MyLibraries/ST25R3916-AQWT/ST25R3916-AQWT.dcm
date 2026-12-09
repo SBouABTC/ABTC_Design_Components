@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP ST25R3916-AQWT
+D STMICROELECTRONICS - ST25R3916-AQWT - RFID, READ/WRITE, 13.56MHZ, VFQFPN-32
+K
+F https://www.st.com/resource/en/datasheet/st25r3916.pdf
+$ENDCMP
+#
+#End Doc Library

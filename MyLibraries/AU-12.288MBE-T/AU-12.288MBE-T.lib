@@ -1,0 +1,27 @@
+EESchema-LIBRARY Version 2.3
+#encoding utf-8
+#SamacSys ECAD Model AU-12.288MBE-T
+#/17078231/1327196/2.50/4/3/Crystal or Oscillator
+DEF AU-12.288MBE-T Y 0 30 Y Y 1 F N
+F0 "Y" 1450 300 50 H V L CNN
+F1 "AU-12.288MBE-T" 1450 200 50 H V L CNN
+F2 "AU12288MBET" 1450 100 50 H I L CNN
+F3 "http://www.txccrystal.com/images/pdf/au.pdf" 1450 0 50 H I L CNN
+F4 "12.288 MHz XO (Standard) CMOS Oscillator 3.3V Enable/Disable 4-SMD, No Lead" 1450 -100 50 H I L CNN "Description"
+F5 "1.1" 1450 -200 50 H I L CNN "Height"
+F6 "TXC CORPORATION" 1450 -300 50 H I L CNN "Manufacturer_Name"
+F7 "AU-12.288MBE-T" 1450 -400 50 H I L CNN "Manufacturer_Part_Number"
+F8 "" 1450 -500 50 H I L CNN "Mouser Part Number"
+F9 "" 1450 -600 50 H I L CNN "Mouser Price/Stock"
+F10 "" 1450 -700 50 H I L CNN "Arrow Part Number"
+F11 "" 1450 -800 50 H I L CNN "Arrow Price/Stock"
+DRAW
+X ENABLE_CONTROL 1 0 -100 200 R 50 50 0 0 P
+X GND 2 1600 -100 200 L 50 50 0 0 P
+X OUT 3 1600 0 200 L 50 50 0 0 P
+X VDD 4 0 0 200 R 50 50 0 0 P
+P 5 0 1 6 200 100 1400 100 1400 -200 200 -200 200 100 N
+ENDDRAW
+ENDDEF
+#
+#End Library

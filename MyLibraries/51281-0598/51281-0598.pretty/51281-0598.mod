@@ -1,0 +1,68 @@
+PCBNEW-LibModule-V1  2025-02-20 07:30:06
+# encoding utf-8
+Units mm
+$INDEX
+51281-0594
+$EndINDEX
+$MODULE 51281-0594
+Po 0 0 0 15 67b6d9fe 00000000 ~~
+Li 51281-0594
+Cd 51281-0594
+Kw Connector
+Sc 0
+At SMD
+AR 
+Op 0 0 0
+T0 -1.257 1.674 1.27 1.27 0 0.254 N V 21 N "J**"
+T1 -1.257 1.674 1.27 1.27 0 0.254 N I 21 N "51281-0594"
+DS -2.3 0.3 2.3 0.3 0.1 24
+DS 2.3 0.3 2.3 3.85 0.1 24
+DS 2.3 3.85 -2.3 3.85 0.1 24
+DS -2.3 3.85 -2.3 0.3 0.1 24
+DS -2.3 0.3 -2.3 3.85 0.1 21
+DS -2.3 3.85 2.3 3.85 0.1 21
+DS 2.3 3.85 2.3 0.3 0.1 21
+$PAD
+Po -1 0
+Sh "1" R 0.35 0.8 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po -0.5 0
+Sh "2" R 0.35 0.8 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 0 0
+Sh "3" R 0.35 0.8 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 0.5 0
+Sh "4" R 0.35 0.8 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 1 0
+Sh "5" R 0.35 0.8 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po -1.9 2.3
+Sh "6" R 0.6 2.6 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 1.9 2.3
+Sh "7" R 0.6 2.6 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$EndMODULE 51281-0594
+$EndLIBRARY

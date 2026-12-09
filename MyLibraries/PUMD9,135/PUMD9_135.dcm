@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP PUMD9,135
+D Bipolar Transistors - Pre-Biased TRANS RET DOUBLE TAPE-11
+K
+F https://assets.nexperia.com/documents/data-sheet/PEMD9_PUMD9.pdf
+$ENDCMP
+#
+#End Doc Library

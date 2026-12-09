@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "BM_Compact")(type "KiCad")(uri "${KIPRJMOD}/BM_Compact.kicad_sym")(options "")(descr "BlueModule Compact symbol library"))
+)

@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP 830003151
+D Crystals WE-XTAL 8.0MHz 50ppm 13.4 x 4.9mm
+K
+F https://www.we-online.com/catalog/datasheet/830003151.pdf
+$ENDCMP
+#
+#End Doc Library

@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP TAR5S16U_TE85L,F_
+D Linear Voltage Regulator IC Positive Fixed 1 Output 200mA UFV
+K
+F https://toshiba.semicon-storage.com/ap-en/semiconductor/product/power-management-ics/detail.TAR5S16U.html
+$ENDCMP
+#
+#End Doc Library

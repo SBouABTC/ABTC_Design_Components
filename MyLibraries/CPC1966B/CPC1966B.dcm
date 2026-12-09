@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP CPC1966B
+D IXYS 3 A rms SP-NC Solid State Relay, AC, Surface Mount, Power Switch
+K
+F http://www.ixysic.com/home/pdfs.nsf/www/CPC1966B.pdf/$file/CPC1966B.pdf
+$ENDCMP
+#
+#End Doc Library

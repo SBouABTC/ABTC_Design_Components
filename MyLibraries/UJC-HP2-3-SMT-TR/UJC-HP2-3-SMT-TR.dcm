@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP UJC-HP2-3-SMT-TR
+D Type C, 20 Vdc, 3 A, Right Angle, Surface Mount,  1 ??in Plating Thickness, Black Insulator, Power-Only USB Receptacle
+K
+F https://www.sameskydevices.com/product/resource/ujc-hp2-3-smt-tr.pdf
+$ENDCMP
+#
+#End Doc Library

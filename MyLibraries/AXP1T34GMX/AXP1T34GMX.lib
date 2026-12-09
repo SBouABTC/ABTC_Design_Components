@@ -1,0 +1,29 @@
+EESchema-LIBRARY Version 2.3
+#encoding utf-8
+#SamacSys ECAD Model AXP1T34GMX
+#/18912329/1327196/2.50/6/2/Integrated Circuit
+DEF AXP1T34GMX IC 0 30 Y Y 1 F N
+F0 "IC" 950 300 50 H V L CNN
+F1 "AXP1T34GMX" 950 200 50 H V L CNN
+F2 "AXP1T34GMX" 950 100 50 H I L CNN
+F3 "https://assets.nexperia.com/documents/data-sheet/AXP1T34.pdf" 950 0 50 H I L CNN
+F4 "AXP1T34 - Dual supply translating buffer@en-us" 950 -100 50 H I L CNN "Description"
+F5 "0.5" 950 -200 50 H I L CNN "Height"
+F6 "Nexperia" 950 -300 50 H I L CNN "Manufacturer_Name"
+F7 "AXP1T34GMX" 950 -400 50 H I L CNN "Manufacturer_Part_Number"
+F8 "771-AXP1T34GMX" 950 -500 50 H I L CNN "Mouser Part Number"
+F9 "https://www.mouser.co.uk/ProductDetail/Nexperia/AXP1T34GMX?qs=mELouGlnn3cUfPoqxf3wYw%3D%3D" 950 -600 50 H I L CNN "Mouser Price/Stock"
+F10 "AXP1T34GMX" 950 -700 50 H I L CNN "Arrow Part Number"
+F11 "https://www.arrow.com/en/products/axp1t34gmx/nexperia?region=nac" 950 -800 50 H I L CNN "Arrow Price/Stock"
+DRAW
+X VCCI 1 0 0 200 R 50 50 0 0 P
+X A 2 0 -100 200 R 50 50 0 0 P
+X GND 3 0 -200 200 R 50 50 0 0 P
+X Y 4 1100 -200 200 L 50 50 0 0 P
+X N.C. 5 1100 -100 200 L 50 50 0 0 N
+X VCCO 6 1100 0 200 L 50 50 0 0 P
+P 5 0 1 6 200 100 900 100 900 -300 200 -300 200 100 N
+ENDDRAW
+ENDDEF
+#
+#End Library

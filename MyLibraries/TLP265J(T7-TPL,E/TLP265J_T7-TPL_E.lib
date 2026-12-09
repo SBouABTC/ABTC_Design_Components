@@ -1,0 +1,27 @@
+EESchema-LIBRARY Version 2.3
+#encoding utf-8
+#SamacSys ECAD Model TLP265J_T7-TPL,E
+#/806708/1327196/2.50/4/4/Integrated Circuit
+DEF TLP265J_T7-TPL,E IC 0 30 Y Y 1 F N
+F0 "IC" 2150 300 50 H V L CNN
+F1 "TLP265J_T7-TPL,E" 2150 200 50 H V L CNN
+F2 "TLP268JTPRE" 2150 100 50 H I L CNN
+F3 "http://toshiba.semicon-storage.com/info/docget.jsp?did=13730&prodName=TLP265J" 2150 0 50 H I L CNN
+F4 "Triac & SCR Output Optocouplers X36PBF Triac Couplr Trigger Currnt 100C" 2150 -100 50 H I L CNN "Description"
+F5 "2.2" 2150 -200 50 H I L CNN "Height"
+F6 "Toshiba" 2150 -300 50 H I L CNN "Manufacturer_Name"
+F7 "TLP265J(T7-TPL,E" 2150 -400 50 H I L CNN "Manufacturer_Part_Number"
+F8 "757-TLP265J(T7-TPLE" 2150 -500 50 H I L CNN "Mouser Part Number"
+F9 "https://www.mouser.co.uk/ProductDetail/Toshiba/TLP265JT7-TPLE?qs=HVbQlW5zcXWQfFJs0oRluQ%3D%3D" 2150 -600 50 H I L CNN "Mouser Price/Stock"
+F10 "TLP265J(T7-TPL,E" 2150 -700 50 H I L CNN "Arrow Part Number"
+F11 "https://www.arrow.com/en/products/tlp265j-t7-tple/toshiba?region=nac" 2150 -800 50 H I L CNN "Arrow Price/Stock"
+DRAW
+X A 1 0 -100 200 R 50 50 0 0 P
+X K 3 2300 -100 200 L 50 50 0 0 P
+X TRIAC_TERMINAL_1 4 2300 0 200 L 50 50 0 0 P
+X TRIAC_TERMINAL_2 6 0 0 200 R 50 50 0 0 P
+P 5 0 1 6 200 100 2100 100 2100 -200 200 -200 200 100 N
+ENDDRAW
+ENDDEF
+#
+#End Library

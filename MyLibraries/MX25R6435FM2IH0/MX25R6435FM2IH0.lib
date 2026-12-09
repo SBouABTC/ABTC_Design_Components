@@ -1,0 +1,31 @@
+EESchema-LIBRARY Version 2.3
+#encoding utf-8
+#SamacSys ECAD Model MX25R6435FM2IH0
+#/1038882/793702/2.50/8/3/Integrated Circuit
+DEF MX25R6435FM2IH0 IC 0 30 Y Y 1 F N
+F0 "IC" 2250 300 50 H V L CNN
+F1 "MX25R6435FM2IH0" 2250 200 50 H V L CNN
+F2 "SOIC127P790X216-8N" 2250 100 50 H I L CNN
+F3 "https://datasheet.datasheetarchive.com/originals/distributors/DKDS-14/274584.pdf" 2250 0 50 H I L CNN
+F4 "IC FLASH 64M SPI 80MHZ 8SOP" 2250 -100 50 H I L CNN "Description"
+F5 "2.16" 2250 -200 50 H I L CNN "Height"
+F6 "Macronix" 2250 -300 50 H I L CNN "Manufacturer_Name"
+F7 "MX25R6435FM2IH0" 2250 -400 50 H I L CNN "Manufacturer_Part_Number"
+F8 "" 2250 -500 50 H I L CNN "Mouser Part Number"
+F9 "" 2250 -600 50 H I L CNN "Mouser Price/Stock"
+F10 "MX25R6435FM2IH0" 2250 -700 50 H I L CNN "Arrow Part Number"
+F11 "https://www.arrow.com/en/products/mx25r6435fm2ih0/macronix-international?region=nac" 2250 -800 50 H I L CNN "Arrow Price/Stock"
+DRAW
+X CS# 1 0 0 200 R 50 50 0 0 P
+X SO/SIO1 2 0 -100 200 R 50 50 0 0 P
+X WP#/SIO2 3 0 -200 200 R 50 50 0 0 P
+X GND 4 0 -300 200 R 50 50 0 0 P
+X VCC 8 2400 0 200 L 50 50 0 0 P
+X RESET#/SIO3_OR_HOLD#/SIO3 7 2400 -100 200 L 50 50 0 0 P
+X SCLK 6 2400 -200 200 L 50 50 0 0 P
+X SI/SIO0 5 2400 -300 200 L 50 50 0 0 P
+P 5 0 1 6 200 100 2200 100 2200 -400 200 -400 200 100 N
+ENDDRAW
+ENDDEF
+#
+#End Library

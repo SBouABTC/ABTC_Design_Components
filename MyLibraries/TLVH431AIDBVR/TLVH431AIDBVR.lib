@@ -1,0 +1,28 @@
+EESchema-LIBRARY Version 2.3
+#encoding utf-8
+#SamacSys ECAD Model TLVH431AIDBVR
+#/607440/1327196/2.50/5/0/Integrated Circuit
+DEF TLVH431AIDBVR IC 0 30 Y Y 1 F N
+F0 "IC" 1250 300 50 H V L CNN
+F1 "TLVH431AIDBVR" 1250 200 50 H V L CNN
+F2 "SOT95P280X145-5N" 1250 100 50 H I L CNN
+F3 "http://www.ti.com/lit/gpn/tlvh431a" 1250 0 50 H I L CNN
+F4 "1% Accuracy Low-Voltage Wide-Operating Current Adjustable Precision Shunt Regulator" 1250 -100 50 H I L CNN "Description"
+F5 "" 1250 -200 50 H I L CNN "Height"
+F6 "Texas Instruments" 1250 -300 50 H I L CNN "Manufacturer_Name"
+F7 "TLVH431AIDBVR" 1250 -400 50 H I L CNN "Manufacturer_Part_Number"
+F8 "595-TLVH431AIDBVR" 1250 -500 50 H I L CNN "Mouser Part Number"
+F9 "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TLVH431AIDBVR?qs=m96fseALk3XYdKhKLn8C4g%3D%3D" 1250 -600 50 H I L CNN "Mouser Price/Stock"
+F10 "TLVH431AIDBVR" 1250 -700 50 H I L CNN "Arrow Part Number"
+F11 "https://www.arrow.com/en/products/tlvh431aidbvr/texas-instruments?region=nac" 1250 -800 50 H I L CNN "Arrow Price/Stock"
+DRAW
+X NC 1 0 0 200 R 50 50 0 0 N
+X ANODE 2 0 -100 200 R 50 50 0 0 P
+X CATHODE 3 0 -200 200 R 50 50 0 0 P
+X REF 4 1400 -100 200 L 50 50 0 0 P
+X ANODE_2 5 1400 0 200 L 50 50 0 0 P
+P 5 0 1 6 200 100 1200 100 1200 -300 200 -300 200 100 N
+ENDDRAW
+ENDDEF
+#
+#End Library

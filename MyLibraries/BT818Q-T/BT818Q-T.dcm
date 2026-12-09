@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP BT818Q-T
+D BT818Q-T, Graphics Controller 60MHz 1920 x 480, 1.024 MB RAM, VQFN
+K
+F https://componentsearchengine.com/Datasheets/2/BT818Q-T.pdf
+$ENDCMP
+#
+#End Doc Library

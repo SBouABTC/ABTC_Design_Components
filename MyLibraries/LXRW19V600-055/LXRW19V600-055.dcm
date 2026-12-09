@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP LXRW19V600-055
+D Trimmer / Variable Capacitors 1.3x0.9mm 60pF@0V 30pF@3 or 5V
+K
+F https://www.murata.com/~/media/webrenewal/products/capacitor/variable/variable/lxrw19v600-055_datasheet_180723.ashx?la=en-us
+$ENDCMP
+#
+#End Doc Library

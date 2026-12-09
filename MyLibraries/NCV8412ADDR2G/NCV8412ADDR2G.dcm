@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP NCV8412ADDR2G
+D Power Switch/Driver 1:1 N-Channel 5.9A 8-SOIC
+K
+F https://www.onsemi.com/pdf/datasheet/ncv8412-d.pdf
+$ENDCMP
+#
+#End Doc Library

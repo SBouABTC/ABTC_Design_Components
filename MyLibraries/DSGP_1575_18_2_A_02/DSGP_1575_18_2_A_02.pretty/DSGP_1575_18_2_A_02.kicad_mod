@@ -1,0 +1,324 @@
+(footprint "DSGP.1575.18.2.A.02"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Taoglas DSGP.1575.18.2.A.02, GPS L1/Galileo E1 1575.42 MHz, nominal 18x18x2 mm. Land numbering per SPE-17-8-029-E pp.17-18: RF=8, GND=1-7,9. https://www.taoglas.com/datasheets/DSGP.1575.18.2.A.02.pdf")
+	(tags "Taoglas DSGP GPS Galileo L1 E1 ceramic patch antenna 18x18x2")
+	(property "Reference" "REF**"
+		(at 0 -10.8 0)
+		(layer "F.SilkS")
+		(uuid "d2b9d6d0-a3aa-49e8-8867-46c881658979")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "DSGP.1575.18.2.A.02"
+		(at 0 12.1 0)
+		(layer "F.Fab")
+		(uuid "1ef2dbab-43dc-4514-b29b-e49bbe4f1e47")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.13)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.taoglas.com/datasheets/DSGP.1575.18.2.A.02.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0c664dce-a99b-48de-a9d7-8190efbbc523")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Passive GPS/Galileo patch antenna; RF pad 8; all other numbered pads to GND"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bf95d64a-4dbe-46c0-b8c8-93bc0e693def")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -9.4 -9.4)
+		(end -9.4 9.4)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "5c856130-1b24-4158-9864-d81909168392")
+	)
+	(fp_line
+		(start -9.4 -9.4)
+		(end 9.4 -9.4)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "c3fbd07d-f88e-4b32-9918-ba9874e0be8d")
+	)
+	(fp_line
+		(start -9.4 9.4)
+		(end -3 9.4)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "9ecf5af9-62fe-44e7-8311-60014c4a79f8")
+	)
+	(fp_line
+		(start 3 9.4)
+		(end 9.4 9.4)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "33ffd14e-8ccd-4d7d-9b11-d5aa3e6d6e18")
+	)
+	(fp_line
+		(start 9.4 -9.4)
+		(end 9.4 9.4)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "73e7e634-11fd-4096-b264-2c9a954222d3")
+	)
+	(fp_rect
+		(start -9.65 -9.65)
+		(end 9.65 10.8)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "35f16918-6035-42c4-9161-245c383aa726")
+	)
+	(fp_rect
+		(start -9 -9)
+		(end 9 9)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "7310e3fe-5ca1-4e4c-bced-036e0fc3ef68")
+	)
+	(fp_text user "RF:8"
+		(at 0 11.4 0)
+		(layer "F.SilkS")
+		(uuid "d59838dc-c73b-4547-a194-bc6853b985f5")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "3d8630f9-3cde-4302-b61d-0cb61baf1bae")
+		(effects
+			(font
+				(size 1.1 1.1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "" smd rect
+		(at -6 -6)
+		(size 3.8 3.8)
+		(layers "F.Paste")
+		(uuid "d5e40e34-5d6e-486d-b7ae-13ae324ccb53")
+	)
+	(pad "" smd rect
+		(at -6 0)
+		(size 3.8 3.8)
+		(layers "F.Paste")
+		(uuid "db148506-c35a-4c49-b786-bc8a4a617ec0")
+	)
+	(pad "" smd rect
+		(at -6 6)
+		(size 3.8 3.8)
+		(layers "F.Paste")
+		(uuid "80d09ef7-b485-423e-a4c9-fb0a23a2e597")
+	)
+	(pad "" smd rect
+		(at 0 -6)
+		(size 3.8 3.8)
+		(layers "F.Paste")
+		(uuid "0840441a-b51a-40ab-a0d4-b3dd157fd262")
+	)
+	(pad "" smd rect
+		(at 0 0)
+		(size 3.8 3.8)
+		(layers "F.Paste")
+		(uuid "65b7e9a3-1234-4f5f-bdf3-948fc94f20ce")
+	)
+	(pad "" smd rect
+		(at 0 8.5)
+		(size 1.5 1.5)
+		(layers "F.Paste")
+		(uuid "53f0d190-42d6-4105-a410-e8e06fbca89f")
+	)
+	(pad "" smd rect
+		(at 6 -6)
+		(size 3.8 3.8)
+		(layers "F.Paste")
+		(uuid "f8cc9d57-b387-4869-bc9d-d60f315e8a55")
+	)
+	(pad "" smd rect
+		(at 6 0)
+		(size 3.8 3.8)
+		(layers "F.Paste")
+		(uuid "b8434e7f-13b5-4c0f-a20a-eca78bfa10a7")
+	)
+	(pad "" smd rect
+		(at 6 6)
+		(size 3.8 3.8)
+		(layers "F.Paste")
+		(uuid "0f34c147-7e77-47e1-97a3-2c263a172b74")
+	)
+	(pad "1" smd rect
+		(at -6 -6)
+		(size 5 5)
+		(layers "F.Cu" "F.Mask")
+		(solder_mask_margin 0.1)
+		(zone_connect 2)
+		(uuid "56952b19-5f06-4b04-9fa3-da607f4bc0cc")
+	)
+	(pad "2" smd rect
+		(at 0 -6)
+		(size 5 5)
+		(layers "F.Cu" "F.Mask")
+		(solder_mask_margin 0.1)
+		(zone_connect 2)
+		(uuid "45abb18e-cc96-46d6-8a92-c2d2ebd955d5")
+	)
+	(pad "3" smd rect
+		(at 6 -6)
+		(size 5 5)
+		(layers "F.Cu" "F.Mask")
+		(solder_mask_margin 0.1)
+		(zone_connect 2)
+		(uuid "edbd392c-12fe-4097-9bf5-641666a40386")
+	)
+	(pad "4" smd rect
+		(at -6 0)
+		(size 5 5)
+		(layers "F.Cu" "F.Mask")
+		(solder_mask_margin 0.1)
+		(zone_connect 2)
+		(uuid "780cd422-0cde-4c41-86db-1b0c5c947f54")
+	)
+	(pad "5" smd rect
+		(at 0 0)
+		(size 5 5)
+		(layers "F.Cu" "F.Mask")
+		(solder_mask_margin 0.1)
+		(zone_connect 2)
+		(uuid "813678fe-232c-43ac-b679-238355143b28")
+	)
+	(pad "6" smd rect
+		(at 6 0)
+		(size 5 5)
+		(layers "F.Cu" "F.Mask")
+		(solder_mask_margin 0.1)
+		(zone_connect 2)
+		(uuid "d1f4920e-7c0c-482f-bd7e-14efec4b97c7")
+	)
+	(pad "7" smd rect
+		(at -6 6)
+		(size 5 5)
+		(layers "F.Cu" "F.Mask")
+		(solder_mask_margin 0.1)
+		(zone_connect 2)
+		(uuid "ae578515-c2ab-4bc1-8d24-91091ecd98f3")
+	)
+	(pad "8" smd rect
+		(at 0 8.5)
+		(size 2 2)
+		(layers "F.Cu" "F.Mask")
+		(solder_mask_margin 0.1)
+		(uuid "50d6e968-0e8e-4bbf-8dbd-7d17051e88f8")
+	)
+	(pad "9" smd rect
+		(at 6 6)
+		(size 5 5)
+		(layers "F.Cu" "F.Mask")
+		(solder_mask_margin 0.1)
+		(zone_connect 2)
+		(uuid "71422f77-a855-4d6b-9aa0-c642fe352e37")
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layers "F.Cu" "B.Cu" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
+			"In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu"
+			"In15.Cu" "In16.Cu" "In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu"
+			"In22.Cu" "In23.Cu" "In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu"
+			"In29.Cu" "In30.Cu"
+		)
+		(uuid "83893d39-4f37-40e0-aeed-544d0f9baf23")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.01)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour not_allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.2)
+			(thermal_bridge_width 0.2)
+		)
+		(polygon
+			(pts
+				(xy -2 6.5) (xy 2 6.5) (xy 2 10.5) (xy 0.5 10.5) (xy 0.5 9.5) (xy 1 9.5) (xy 1 7.5) (xy -1 7.5)
+				(xy -1 9.5) (xy -0.5 9.5) (xy -0.5 10.5) (xy -2 10.5)
+			)
+		)
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/DSGP_1575_18_2_A_02_KiCad10/3D/DSGP.1575.18.2.A.02.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

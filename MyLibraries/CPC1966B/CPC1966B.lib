@@ -1,0 +1,31 @@
+EESchema-LIBRARY Version 2.3
+#encoding utf-8
+#SamacSys ECAD Model CPC1966B
+#/1274282/1327196/2.50/8/4/Relay or Contactor
+DEF CPC1966B K 0 30 Y Y 1 F N
+F0 "K" 1250 300 50 H V L CNN
+F1 "CPC1966B" 1250 200 50 H V L CNN
+F2 "CPC1966B" 1250 100 50 H I L CNN
+F3 "http://www.ixysic.com/home/pdfs.nsf/www/CPC1966B.pdf/$file/CPC1966B.pdf" 1250 0 50 H I L CNN
+F4 "IXYS 3 A rms SP-NC Solid State Relay, AC, Surface Mount, Power Switch" 1250 -100 50 H I L CNN "Description"
+F5 "3.352" 1250 -200 50 H I L CNN "Height"
+F6 "LITTELFUSE" 1250 -300 50 H I L CNN "Manufacturer_Name"
+F7 "CPC1966B" 1250 -400 50 H I L CNN "Manufacturer_Part_Number"
+F8 "849-CPC1966B" 1250 -500 50 H I L CNN "Mouser Part Number"
+F9 "https://www.mouser.co.uk/ProductDetail/IXYS-Integrated-Circuits/CPC1966B?qs=oHQ4mmIs2FIWwnJL1oTJXg%3D%3D" 1250 -600 50 H I L CNN "Mouser Price/Stock"
+F10 "CPC1966B" 1250 -700 50 H I L CNN "Arrow Part Number"
+F11 "https://www.arrow.com/en/products/cpc1966b/littelfuse?region=nac" 1250 -800 50 H I L CNN "Arrow Price/Stock"
+DRAW
+X N/C_1 1 0 0 200 R 50 50 0 0 P
+X +_LED 2 0 -100 200 R 50 50 0 0 P
+X -_LED 3 0 -200 200 R 50 50 0 0 P
+X N/C_2 4 0 -300 200 R 50 50 0 0 P
+X AC_LOAD_1 5 1400 -300 200 L 50 50 0 0 P
+X AC_LOAD_2 6 1400 -200 200 L 50 50 0 0 P
+X AC_LOAD_3 7 1400 -100 200 L 50 50 0 0 P
+X AC_LOAD_4 8 1400 0 200 L 50 50 0 0 P
+P 5 0 1 6 200 100 1200 100 1200 -400 200 -400 200 100 N
+ENDDRAW
+ENDDEF
+#
+#End Library

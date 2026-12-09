@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP LQH2HPN4R7MGRL
+D LQH2HPN_GR Series Inductor 4.7uH +/-20% 1008 (2520)
+K
+F https://search.murata.co.jp/Ceramy/image/img/P02/JELF243A-0103.pdf
+$ENDCMP
+#
+#End Doc Library

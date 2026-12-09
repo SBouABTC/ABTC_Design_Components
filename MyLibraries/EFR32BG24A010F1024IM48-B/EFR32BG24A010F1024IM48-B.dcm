@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP EFR32BG24A010F1024IM48-B
+D RF System on a Chip - SoC BG24, 2.4 GHz, 1024kB Flash, 128kB RAM, +10 dBm, +125C, QFN48
+K
+F https://www.silabs.com/documents/public/data-sheets/efr32bg24-datasheet.pdf
+$ENDCMP
+#
+#End Doc Library

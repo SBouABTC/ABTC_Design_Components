@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP ECS-240-12-37B-CKY-TR
+D CRYSTAL 24.0000MHZ 12PF SMD
+K
+F https://www.ecsxtal.com/store/pdf/ECX-1637B.pdf
+$ENDCMP
+#
+#End Doc Library

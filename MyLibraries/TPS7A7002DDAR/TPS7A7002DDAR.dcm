@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP TPS7A7002DDAR
+D Very Low Input, Very Low Dropout 3-A Regulator With Enable
+K
+F http://www.ti.com/lit/gpn/tps7a7002
+$ENDCMP
+#
+#End Doc Library

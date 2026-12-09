@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP FDS2734
+D FDS2734, N-channel MOSFET Transistor, 3A 250V, 8-Pin SO-8
+K
+F https://datasheet.datasheetarchive.com/originals/distributors/Datasheets_SAMA/71b213ce5dc73cddcf46dd8dc9c806d4.pdf
+$ENDCMP
+#
+#End Doc Library

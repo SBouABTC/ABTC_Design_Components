@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP XF2M-4015-1A
+D 40 Position FPC Connector Contacts, Top and Bottom 0.020" (0.50mm) Surface Mount, Right Angle
+K
+F https://omronfs.omron.com/en_US/ecb/products/pdf/en-xf3m_xf2m.pdf
+$ENDCMP
+#
+#End Doc Library

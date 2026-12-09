@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP NRF7001-QFAA-R
+D RF System on a Chip - SoC Wireless system-on-chip component HTS: 8542.31.0001
+K
+F https://www.mouser.ca/pdfDocs/Nordic_nRF7002-DK_PB.pdf
+$ENDCMP
+#
+#End Doc Library
